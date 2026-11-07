@@ -1,19 +1,15 @@
 ---
 name: orangy-blues
 description: >-
-  "Orangy Blues": a locked 9:16 style for a LONG talking-head clip (1-3 min) where the words, analogy animations and
-  full-screen B-roll are the edit, in an orange + blue palette. Kicker words blur in one by one, a HUGE orange-gradient
-  word lands BEHIND the head (cut-out layer above, no stroke), serif-italic words land BELOW the chin; every sentence is
-  also visualised with a small 2D/3D analogy (kettlebell + GB counter, trash bin, search bar to app card, files into a
-  folder, AI orb, moon to sun, one figure standing out of a crowd, tilted 3D hub panel); a different card composition per
-  section (logo dock, vertical column, row on the chest, cascade, fan); full-screen B-roll stills and phone footage with
-  circle / wipe reveals; two film-burn transitions only (rotated to portrait, screen blend); trailer-movie music whose
-  hits and drop are aligned to story beats; and a final "Result & Feedback" outro where the whole scene blurs and
-  screenshots of student results enter one by one, almost full screen with a margin. Calm sine camera, footage grade
-  untouched, never into the platform's right-hand rail or the top 168 px. Use whenever the student says "Orangy Blues",
-  "style orange biru", or asks for a long 9:16 talking-head edit with kinetic words behind
-  the head, analogy animations, trailer music and a blurred results outro, even without naming it. Built with
-  HyperFrames; renders the real MP4.
+  "Orangy Blues": a locked 9:16 style for a LONG talking-head clip (1-3 min) where kinetic words, analogy animations
+  and full-screen B-roll are the edit, in orange + blue. Kicker words blur in one by one, a HUGE orange-gradient word
+  lands BEHIND the head (cut-out above, no stroke), serif-italic words land BELOW the chin. Each sentence gets a small
+  2D/3D analogy, each section a different card layout (dock, column, row, cascade, fan); full-screen B-roll with circle
+  or wipe reveals, two film-burn transitions only, trailer music with hits on story beats, and a blurred "Result &
+  Feedback" outro where result screenshots enter one by one. Calm camera, grade untouched, safe from the right rail and
+  top 168 px. Use whenever the student says "Orangy Blues", "style orange biru", or asks for a long 9:16 talking-head
+  edit with words behind the head, analogy animations, trailer music and a results outro. Built with HyperFrames;
+  renders the real MP4.
 ---
 
 # Orangy Blues
