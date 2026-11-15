@@ -74,6 +74,7 @@ Claude akan tanya maklumat yang kurang, dan takkan reka testimoni atau harga.
 | Konstruktivis | "Konstruktivis" | Motion paper-cut merah/hitam, tiada cut |
 | Sketch Whiteboard | "Sketch Whiteboard" | Explainer lukisan tangan |
 | Break Pattern | "Break Pattern" | Gambar cut-out kau + kad kertas, mustard/navy |
+| High Motion UI | "High Motion UI" | Iklan produk digital / kursus / app, 16:9. UI kaca gaya Apple, cursor bina logo live, demo feature boleh klik, page gelap-cerah dengan slide board, muzik funk |
 
 ## Tips
 - **Laptop paling stabil untuk render.** Phone sesuai untuk minta plan, skrip atau storyboard.

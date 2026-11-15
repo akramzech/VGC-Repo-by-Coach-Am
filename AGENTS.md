@@ -30,6 +30,7 @@ Talk to the student in Bahasa Melayu (casual, like Coach Am) unless they write i
 | `konstruktivis-paper-cut` | "Konstruktivis" | Red / black / cream paper-cut with no hard cuts. Each scene zooms through a shape |
 | `sketch-whiteboard-style` | "Sketch Whiteboard" | Hand-drawn whiteboard: a blue pencil draws in sync with the voice |
 | `break-pattern-story-style` | "Break Pattern" | Cut-out photos of the student change pose per beat, beside neo-paper cards (mustard / navy) |
+| `high-motion-ui` | "High Motion UI" | 16:9 ad for a digital product, course or app: Apple-style glass UI, a named cursor builds the logo live, real features demoed as clickable UI, dark/light pages joined by board-pan slides, upbeat funk under the voice |
 
 If the student doesn't know which style to pick, ask what they have (footage or only a voice-over), the platform (9:16 or 16:9) and the mood. Then suggest two styles from the matching category.
 
