@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="UTF-8"><meta name="viewport" content="width=1080, height=1920">
+<title>Red Blue Grade - Before After (slider then composition)</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:'Figtree';font-weight:700;src:url('assets/fonts/figtree-700.woff2') format('woff2');}
+@font-face{font-family:'Figtree';font-weight:800;src:url('assets/fonts/figtree-800.woff2') format('woff2');}
+html,body{margin:0;background:#000}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;color:#fff;font-family:'Figtree',system-ui,sans-serif}
+.full{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#bg{background:radial-gradient(1500px 560px at 50% 112%,rgba(222,44,64,.40) 0%,rgba(150,22,44,.20) 38%,rgba(60,8,20,.06) 62%,rgba(0,0,0,0) 78%),radial-gradient(1100px 420px at 50% -8%,rgba(21,169,242,.15) 0%,rgba(21,169,242,0) 70%),linear-gradient(180deg,#10131A 0%,#0B0D12 52%,#07080B 100%)}
+/* composition background: the cars-in-tunnel photo (appears at the transition) */
+#gx{opacity:0;background:#000 url(assets/img/bg_cars.jpg) center/cover no-repeat}
+.card{position:absolute;left:0;top:0;width:1080px;height:1920px;border-radius:0;overflow:hidden;box-sizing:border-box;border:0 solid rgba(255,255,255,.55);box-shadow:0 40px 90px rgba(0,0,0,.6);transform-origin:0 0}
+#cRaw .rv{position:absolute;left:-1190px;top:0;width:3413px;height:1920px;object-fit:cover}
+#plateW{position:absolute;left:0;top:0;width:100%;height:100%}
+#dimR{position:absolute;left:0;top:0;width:100%;height:100%;background:#05070B;opacity:0}
+.card video{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;display:block}
+#line{position:absolute;top:0;width:4px;height:1920px;background:#fff;box-shadow:0 0 24px rgba(255,255,255,.6)}
+#hdl{position:absolute;top:1316px;width:88px;height:88px;border-radius:44px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;color:#10131A;font-weight:800;font-size:44px;letter-spacing:-4px}
+.pill{position:absolute;display:flex;align-items:center;gap:14px;height:68px;padding:0 28px;border-radius:34px;font-weight:700;font-size:34px;white-space:nowrap}
+.pill img{width:40px;height:40px;border-radius:10px}
+.g{background:rgba(20,24,32,.82);border:2px solid rgba(255,255,255,.28);color:#fff}
+.b{background:linear-gradient(180deg,#2FB6FF,#0A8FD8);box-shadow:0 8px 0 rgba(10,107,176,.5),inset 0 2px 0 rgba(255,255,255,.4)}
+</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="166.4" data-width="1080" data-height="1920">
+  <div id="bg" class="full"></div>
+  <div id="gx" class="full"></div>
+  <div id="cRaw" class="card"><video id="raw1" class="clip rv" src="assets/raw_real.mp4" muted playsinline data-start="0" data-duration="123.0" data-media-start="0" data-track-index="0"></video><img id="rawHold" class="clip rv" src="assets/raw_hold.png" data-start="123.0" data-duration="14.58" data-track-index="0"><video id="raw2" class="clip rv" src="assets/raw_real.mp4" muted playsinline data-start="137.58" data-duration="28.82" data-media-start="123.0" data-track-index="0"></video><div id="plateW"><video id="plate" class="clip" src="assets/raw_plate.mp4" muted playsinline data-start="0" data-duration="12.0" data-track-index="2"></video></div><div id="dimR"></div></div>
+  <div id="cEdit" class="card"><video id="edit" class="clip" src="assets/final.mp4" playsinline data-has-audio="true" data-volume="1" data-start="0" data-duration="166.4" data-track-index="1"></video></div>
+  <div id="line"></div>
+  <div id="hdl">&#8249; &#8250;</div>
+  <div id="pB" class="pill g" style="left:100px;top:250px">Sebelum</div>
+  <div id="pA" class="pill b" style="right:100px;top:250px">Selepas</div>
+  <div id="lbB" class="pill g" style="left:75px;top:1226px;opacity:0">Sebelum</div>
+  <div id="lbA" class="pill b" style="left:410px;top:290px;opacity:0"><img src="assets/logos/logo_brand.png">Claude edit</div>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+const $ = (s) => document.querySelector(s);
+/* slider state: x = where the edited side starts (% of the card width), lh = line/handle visibility */
+const st = { x: 100, lh: 1 };
+function upd() {
+  $('#cEdit').style.clipPath = 'inset(0 0 0 ' + st.x + '%)';
+  const px = 10.8 * st.x;
+  $('#line').style.left = (px - 2) + 'px'; $('#hdl').style.left = (px - 44) + 'px';
+  const a = Math.max(0, Math.min(1, st.x / 6, (100 - st.x) / 6)) * st.lh;
+  $('#line').style.opacity = a; $('#hdl').style.opacity = a;
+}
+gsap.set('#cRaw, #cEdit', { x: 0, y: 0 });
+upd();
+/* 0-8.5 s : the slider opens to the middle and stays there; 8.5-9.5 s it glides left so the ChatGPT card is revealed whole (no half-cut words) */
+tl.fromTo(st, { x: 100 }, { x: 50, duration: 1.0, ease: 'power3.inOut', onUpdate: upd }, 0.4);
+tl.to(st, { x: 7, duration: 1.0, ease: 'power2.inOut', onUpdate: upd }, 8.5);
+tl.to('#pB', { opacity: 0, duration: 0.3 }, 9.0);
+
+/* 11 s : transition (preview option) */
+tl.to(st, { lh: 0, duration: 0.25, onUpdate: upd }, 11.0);
+tl.to('#pB, #pA', { opacity: 0, duration: 0.25 }, 11.0);
+/* A - pull-back: both cards leave the full-screen frame in ONE move (same ease, same start) while the photo fades in and settles */
+tl.fromTo('#gx', { scale: 1.18 }, { scale: 1, duration: 1.8, ease: 'power2.out' }, 11.0);
+tl.to('#bg', { opacity: 0, duration: 1.2, ease: 'power1.inOut' }, 11.0);
+tl.to('#gx', { opacity: 1, duration: 1.2, ease: 'power1.inOut' }, 11.0);
+tl.to(st, { x: 0, duration: 0.5, ease: 'power2.out', onUpdate: upd }, 11.0);
+tl.to('#cRaw', { x: 60, y: 700, scale: 0.25926, borderRadius: 69, borderWidth: 8, duration: 1.4, ease: 'expo.inOut' }, 11.0);
+tl.to('#cEdit', { x: 380, y: 380, scale: 0.59259, borderRadius: 44, borderWidth: 5, duration: 1.4, ease: 'expo.inOut' }, 11.0);
+tl.fromTo('#lbA', { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power2.out' }, 12.3);
+tl.fromTo('#lbB', { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.5, ease: 'power2.out' }, 12.45);
+/* the hook keeps the original raw plate; once the two cards separate, the Before card swaps to the real raw file (same moment, cross-faded while it moves) */
+tl.to('#plateW', { opacity: 0, duration: 0.5, ease: 'power1.inOut' }, 11.3);
+/* montage: the raw clip is paused underneath, so its card rests quietly while the edit plays */
+tl.to('#dimR', { opacity: 0.72, duration: 0.5 }, 120.2);
+tl.to('#lbB', { opacity: 0.35, duration: 0.5 }, 120.2);
+tl.to('#dimR', { opacity: 0, duration: 0.5 }, 140.4);
+tl.to('#lbB', { opacity: 1, duration: 0.5 }, 140.4);
+window.__timelines = window.__timelines || {}; window.__timelines['main'] = tl;
+</script></body></html>

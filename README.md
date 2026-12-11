@@ -67,6 +67,7 @@ Claude akan tanya maklumat yang kurang, dan takkan reka testimoni atau harga.
 | Long-Form Video | "Long-Form Video" | Vlog YouTube 3–10 minit, hook dari ayat paling klimaks, boleh potong jadi Shorts |
 | Orangy Blues | "Orangy Blues" | Klip bercakap 9:16 yang panjang (1–3 minit): perkataan besar oren di belakang kepala, animasi analogi, B-roll skrin penuh, muzik trailer dan penutup "Result & Feedback" dengan latar blur |
 | Premium Black | "Premium Black" | Iklan / explainer bercakap gaya premium hitam-putih: selang-seli presenter dengan pentas hitam, perkataan putih besar di belakang kepala, hologram kaca, hook gelembung chat. 16:9 dulu, kemudian 9:16 |
+| Red Blue Grade | "Red Blue Grade" | Iklan / explainer bercakap gaya gelap merah-biru: cahaya merah dari bawah dan biru halus di atas, chip kaca cyan, kotak highlight biru, kad bukti sebenar. Ada video Before/After: slider skrin penuh yang pecah jadi kad raw kecil dan kad edit besar. 9:16 dan 16:9 |
 
 ### ✨ Motion Ad (tak perlu footage)
 | Style | Sebut | Sesuai untuk |
