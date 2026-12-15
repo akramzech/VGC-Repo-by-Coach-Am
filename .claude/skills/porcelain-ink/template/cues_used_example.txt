@@ -1,0 +1,61 @@
+# SFX cues of the worked example (time s, peak dBFS before SFX_GAIN, role key, what it marks).
+# Every cue used a different file from the student's own SFX folder (SFX_DIR); role keys match mix.py.
+  3.45 -26.0 dB  pop           preview card 1
+  4.00 -26.0 dB  pop           preview card 2
+  4.55 -27.0 dB  pop           preview card 3
+  8.45 -29.0 dB  marker        strike line over the "replace us" words
+ 11.45 -28.0 dB  bubble        role chip 1
+ 12.95 -27.0 dB  bubble        role chip 2
+ 13.40 -30.0 dB  whoosh        slide 1 (soft)
+ 15.05 -27.0 dB  click         wheels panel
+ 16.60 -29.0 dB  ping          LUT card
+ 18.35 -26.0 dB  click         B01 card
+ 18.50 -28.0 dB  bubble        "own settings" pill
+ 21.30 -30.0 dB  beep          slider
+ 23.60 -28.0 dB  pop           variations
+ 24.94 -26.0 dB  stamp         SOP stamp
+ 25.50 -25.0 dB  swish         slide 2
+ 27.20 -27.0 dB  click         skills.md line 1
+ 27.95 -27.0 dB  click         line 2
+ 28.70 -27.0 dB  click         line 3
+ 30.00 -31.0 dB  shimmer       Claude spark
+ 30.65 -28.0 dB  click         copy chip
+ 32.35 -31.0 dB  transition    mi3 iris (airy, soft)
+ 34.50 -30.0 dB  clock         clock
+ 41.10 -26.0 dB  swish         slide 3
+ 41.65 -29.0 dB  ting          B05 card
+ 43.05 -29.0 dB  chime         graph card
+ 43.80 -29.0 dB  notification  v1
+ 44.90 -29.0 dB  notification  v2
+ 45.70 -29.0 dB  notification  v3
+ 47.70 -29.0 dB  knock         "not magic"
+ 51.80 -30.0 dB  beep          "automate"
+ 53.50 -30.0 dB  whoosh        ladder slide in
+ 54.80 -26.0 dB  mouse         cursor start
+ 57.10 -27.0 dB  key           fill
+ 58.00 -33.0 dB  tape          counter
+ 59.35 -30.0 dB  transition    mi6 iris
+ 62.65 -26.0 dB  click         Cut out click
+ 62.95 -31.0 dB  zoom          scan line
+ 63.80 -29.0 dB  boing         outline
+ 65.30 -30.0 dB  chime         B07 card
+ 72.05 -26.0 dB  whoosh        slide 4
+ 73.35 -30.0 dB  transition    mi7 iris (product page)
+ 73.95 -30.0 dB  boing         cards
+ 74.70 -26.0 dB  click         button click
+ 75.30 -33.0 dB  typing        thumbnails fill
+ 77.75 -29.0 dB  notification  tool UI
+ 78.40 -30.0 dB  transition    mi8 iris
+ 78.60 -29.0 dB  ting          laptop
+ 79.02 -31.0 dB  success       computer
+ 79.42 -31.0 dB  success       iPhone
+ 79.80 -32.0 dB  typing        tablet
+ 80.75 -32.0 dB  transition    iris out
+ 81.35 -30.0 dB  page          row 1
+ 83.50 -29.0 dB  thud          "AI boleh" stamp 1
+ 84.90 -31.0 dB  page          row 2
+ 88.10 -30.0 dB  thud          row 3
+ 89.20 -30.0 dB  battery       row 4
+ 91.40 -32.0 dB  register      all done
+ 91.90 -26.0 dB  swish         slide 5
+ 92.65 -32.0 dB  camera        raw card

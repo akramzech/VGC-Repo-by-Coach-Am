@@ -1,0 +1,160 @@
+{
+ "title": "Dramatic MC contoh 9:16",
+ "version": 4,
+ "frames": [
+  {
+   "n": 1,
+   "t": 0.8,
+   "line": "(hook) KERJA",
+   "visual": "Hook 1: B-roll 4:3 di tengah; atas/bawah footage lain, bertukar-tukar",
+   "changed": true
+  },
+  {
+   "n": 2,
+   "t": 1.9,
+   "line": "(hook) LAMBAT",
+   "visual": "Hook 2: tunjuk skrin; jalur atas & bawah tukar footage",
+   "changed": true
+  },
+  {
+   "n": 3,
+   "t": 3.9,
+   "line": "(hook) MAKAN MASA",
+   "visual": "Hook 3: MAKAN MASA; jalur atas & bawah footage lain",
+   "changed": true
+  },
+  {
+   "n": 4,
+   "t": 5.8,
+   "line": "Ramai yang saya jumpa ada masalah ni",
+   "visual": "Muka tengah, mata paras sama, name key NAMA ANDA / NAMA BRAND, subtitle bawah dagu",
+   "changed": false
+  },
+  {
+   "n": 5,
+   "t": 7.8,
+   "line": "masalah yang sama semua orang hadapi",
+   "visual": "Cut keras zoom lain, mata kekal paras + tengah yang sama",
+   "changed": false
+  },
+  {
+   "n": 6,
+   "t": 10.4,
+   "line": "Kerja ni lambat siap",
+   "visual": "Zoom lebih rapat, mata masih satu garisan",
+   "changed": false
+  },
+  {
+   "n": 7,
+   "t": 16.6,
+   "line": "Padahal bahan dah ada tapi...",
+   "visual": "Kad krim: BAHAN DAH ADA / TAPI TUNGGU",
+   "changed": false
+  },
+  {
+   "n": 8,
+   "t": 24.7,
+   "line": "(dip senyap)",
+   "visual": "Black dip 0.83 s selepas ayat masalah terakhir",
+   "changed": false
+  },
+  {
+   "n": 9,
+   "t": 26.5,
+   "line": "Sebab itu untuk bisnes owner",
+   "visual": "Selepas dip: muka tengah, zoom rapat",
+   "changed": false
+  },
+  {
+   "n": 10,
+   "t": 30.5,
+   "line": "sekarang dah ada cara baru",
+   "visual": "Kad krim: SISTEM / BARU dalam kotak lime",
+   "changed": false
+  },
+  {
+   "n": 11,
+   "t": 33.4,
+   "line": "Bila team anda dah adapt",
+   "visual": "B-roll 4:3 di tengah; belakang = footage sama, besar, blur 50%, opacity 50%",
+   "changed": true
+  },
+  {
+   "n": 12,
+   "t": 42.4,
+   "line": "mula sebelum team keluar lunch",
+   "visual": "Kad: SEBELUM LUNCH / MULA",
+   "changed": false
+  },
+  {
+   "n": 13,
+   "t": 45.4,
+   "line": "masuk balik lepas rehat, dah siap",
+   "visual": "Kad: SEBELUM LUNCH / KERJA SIAP (kotak lime)",
+   "changed": false
+  },
+  {
+   "n": 14,
+   "t": 49.7,
+   "line": "kalau ada satu projek besar",
+   "visual": "B-roll 4:3 + latar blur 50% / opacity 50%",
+   "changed": true
+  },
+  {
+   "n": 15,
+   "t": 52.3,
+   "line": "berapa banyak bahan nak disemak?",
+   "visual": "B-roll 4:3 + latar blur 50% / opacity 50%",
+   "changed": true
+  },
+  {
+   "n": 16,
+   "t": 58.5,
+   "line": "Sistem semak dan pilih yang terbaik",
+   "visual": "Kad: SATU SEMAKAN / HASIL TERBAIK (kotak lime)",
+   "changed": false
+  },
+  {
+   "n": 17,
+   "t": 65.4,
+   "line": "idea, storytelling, direction",
+   "visual": "Kad: tiga perkataan, DIRECTION dalam kotak lime, hit lagu",
+   "changed": false
+  },
+  {
+   "n": 18,
+   "t": 68.2,
+   "line": "kami latih team anda",
+   "visual": "B-roll 4:3 + latar blur 50% / opacity 50%, tanpa teks",
+   "changed": true
+  },
+  {
+   "n": 19,
+   "t": 71.4,
+   "line": "dan bantu team anda sampai jalan",
+   "visual": "B-roll 4:3 + latar blur 50% / opacity 50%, tanpa teks",
+   "changed": true
+  },
+  {
+   "n": 20,
+   "t": 76.0,
+   "line": "ada tawaran khas untuk bisnes anda",
+   "visual": "Muka zoom, mata satu garisan, subtitle bawah dagu",
+   "changed": false
+  },
+  {
+   "n": 21,
+   "t": 80.9,
+   "line": "TAWARAN KHAS",
+   "visual": "End wall sphere 4:3 + latar sphere blur 50%",
+   "changed": true
+  },
+  {
+   "n": 22,
+   "t": 84.2,
+   "line": "TEKAN LINK",
+   "visual": "Logo (placeholder) + TEKAN LINK atas #1F2519, tahan 2 s+",
+   "changed": false
+  }
+ ]
+}

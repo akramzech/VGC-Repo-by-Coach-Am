@@ -68,6 +68,9 @@ Claude akan tanya maklumat yang kurang, dan takkan reka testimoni atau harga.
 | Orangy Blues | "Orangy Blues" | Klip bercakap 9:16 yang panjang (1–3 minit): perkataan besar oren di belakang kepala, animasi analogi, B-roll skrin penuh, muzik trailer dan penutup "Result & Feedback" dengan latar blur |
 | Premium Black | "Premium Black" | Iklan / explainer bercakap gaya premium hitam-putih: selang-seli presenter dengan pentas hitam, perkataan putih besar di belakang kepala, hologram kaca, hook gelembung chat. 16:9 dulu, kemudian 9:16 |
 | Red Blue Grade | "Red Blue Grade" | Iklan / explainer bercakap gaya gelap merah-biru: cahaya merah dari bawah dan biru halus di atas, chip kaca cyan, kotak highlight biru, kad bukti sebenar. Ada video Before/After: slider skrin penuh yang pecah jadi kad raw kecil dan kad edit besar. 9:16 dan 16:9 |
+| Porcelain Ink | "Porcelain Ink" | Explainer bercakap 9:16 yang tenang dan cerah: mula dengan footage raw, lepas tu presenter atas plat porselin bertitik, satu keyword setiap ayat, B-roll analogi, transition slide ke kiri |
+| Dramatic MC | "Dramatic MC" | Satu kamera tapi nampak macam multi-cam: saiz zoom bertukar setiap ~2 saat, mata kekal di tempat sama. Hook kinetik hijau lime, kad grid krim, B-roll 4:3, penutup TEKAN LINK. 9:16 |
+| Solid Page | "Solid Page" | Iklan bercakap 60–90 s dengan 3 mod: dinding video sendiri dengan perkataan besar di belakang kepala, jalur putih dengan satu perkataan biru atas grafik animasi skrin penuh, dan page biru penuh dengan satu perkataan besar. Zoom ikut mata. 9:16 atau 16:9 |
 
 ### ✨ Motion Ad (tak perlu footage)
 | Style | Sebut | Sesuai untuk |
