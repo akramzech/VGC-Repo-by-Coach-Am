@@ -71,6 +71,7 @@ Claude akan tanya maklumat yang kurang, dan takkan reka testimoni atau harga.
 | Porcelain Ink | "Porcelain Ink" | Explainer bercakap 9:16 yang tenang dan cerah: mula dengan footage raw, lepas tu presenter atas plat porselin bertitik, satu keyword setiap ayat, B-roll analogi, transition slide ke kiri |
 | Dramatic MC | "Dramatic MC" | Satu kamera tapi nampak macam multi-cam: saiz zoom bertukar setiap ~2 saat, mata kekal di tempat sama. Hook kinetik hijau lime, kad grid krim, B-roll 4:3, penutup TEKAN LINK. 9:16 |
 | Solid Page | "Solid Page" | Iklan bercakap 60–90 s dengan 3 mod: dinding video sendiri dengan perkataan besar di belakang kepala, jalur putih dengan satu perkataan biru atas grafik animasi skrin penuh, dan page biru penuh dengan satu perkataan besar. Zoom ikut mata. 9:16 atau 16:9 |
+| Review Produk | "Review Produk" | Satu video review produk yang panjang (Cam A muka + suara, Cam B close-up produk) dipecah jadi 2–3 video pendek 9:16 (25–40 s), setiap satu hook lain: harga, senang guna, unboxing. Label HUD putih terangkan kelebihan produk, kedudukan bertukar setiap beat, caption 1–3 perkataan di tengah, tajuk kuning, penutup TEKAN LINK. Sesuai untuk affiliate |
 
 ### ✨ Motion Ad (tak perlu footage)
 | Style | Sebut | Sesuai untuk |
