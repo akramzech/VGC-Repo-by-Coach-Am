@@ -37,6 +37,7 @@ Talk to the student in Bahasa Melayu (casual, like Coach Am) unless they write i
 | `sketch-whiteboard-style` | "Sketch Whiteboard" | Hand-drawn whiteboard: a blue pencil draws in sync with the voice |
 | `break-pattern-story-style` | "Break Pattern" | Cut-out photos of the student change pose per beat, beside neo-paper cards (mustard / navy) |
 | `high-motion-ui` | "High Motion UI" | 16:9 ad for a digital product, course or app: Apple-style glass UI, a named cursor builds the logo live, real features demoed as clickable UI, dark/light pages joined by board-pan slides, upbeat funk under the voice |
+| `kertas-potong` | "Kertas Potong" | 16:9 classroom explainer from a voice-over and a source (slide, notes, textbook page): warm paper-cut diorama (cream sky, paper sun, teal waves, green hills, soft shadows, grain), a flat SVG scene with simple figures for every sentence, numbered step headers, cream name tags, a staircase recap that lights up as each step is named, slide-left transitions, voice untouched, no music unless asked |
 
 If the student doesn't know which style to pick, ask what they have (footage or only a voice-over), the platform (9:16 or 16:9) and the mood. Then suggest two styles from the matching category.
 
