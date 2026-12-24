@@ -44,6 +44,8 @@ If the student doesn't know which style to pick, ask what they have (footage or 
 ### Scripts and marketing: `vgc-master-knowledge`
 Whenever a student asks for a script, hook, copy, CTA, brief, plan or review, first read `.claude/skills/vgc-master-knowledge/` and use Coach Am's formulas: **HKA** (~8 s), **HIKA** (~20 s) and **SEEIUWTOA** (~40 s), with the exact definitions in the knowledge file. Never invent testimonials, prices or offers. Every video plan starts from an approved script.
 
+Before editing any footage or copying a reference style, read **Part 0 (VGC Editing Rules 2027)** of the same knowledge file: cut list before cutting (silences, fillers, retakes, keep the last complete take), face clear with captions under the chin, social safe zones, grade and voice untouched, and the Copy DNA steps (study editing and motion, map techniques to components, check the Core 14 / Advanced 18 components are installed, side-by-side storyboard).
+
 ### Helper skills (engine, not styles)
 - `hyperframes`, `hyperframes-core`, `hyperframes-animation`, `hyperframes-audio`, `hyperframes-cli`, `hyperframes-creative`, `hyperframes-keyframes`, `hyperframes-registry`, `hyperframes-studio`, `media-use`, `general-video` and `faceless-explainer` are the HyperFrames engine. Read `hyperframes` first whenever you build or render.
 - `storyboard-frames` turns the built composition into numbered storyboard sheets for review. Every style goes through it before rendering.

@@ -50,6 +50,10 @@ Repo ni ada **VGC Master Knowledge** dengan formula skrip Coach Am. Contoh:
 
 Claude akan tanya maklumat yang kurang, dan takkan reka testimoni atau harga.
 
+Knowledge ni juga ada **VGC Editing Rules 2027** (Bahagian 0): cut list senyap dan retake, caption bawah dagu, safe zone, grade dan suara tak diusik, dan langkah Copy DNA (kaji reference, senarai komponen, semak dah install ke belum). Contoh:
+- *"Edit footage dalam input/ ikut VGC Editing Rules 2027. Tunjuk cut list dulu."*
+- *"Copy DNA reference ni: kaji editing dan motion, senaraikan komponen yang perlu dan semak mana yang dah install."*
+
 ## Senarai style
 
 ### 🎥 Footage Sendiri

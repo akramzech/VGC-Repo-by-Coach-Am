@@ -4,11 +4,31 @@ Untuk edisi ini, gunakan HyperFrames sebagai framework komposisi, animasi 2D/3D 
 
 Bina animasi mengikut style terpilih: typography, shape/mask dan komposisi 2D; atau geometri, material, pencahayaan dan kamera Three.js melalui adapter HyperFrames untuk 3D sebenar. Jangan anggap semua style mesti 3D. Perancangan tidak membenarkan render awal; B-roll statik kekal PNG/aset statik.
 
+## Kelulusan storyboard sebelum render video
+
+Kemas kini aliran kerja · 4 November 2026. Formula marketing HKA, HIKA, SEEIUWTOA, gaya bahasa santai dan prinsip editing asal dikekalkan.
+
+**Aliran wajib: semak bahan → plan → student approve plan → bina komposisi dan gambar storyboard → student approve storyboard → render preview video → semak dan baiki → export akhir.**
+
+- Terpakai untuk video daripada footage sendiri, talking head, banyak shot, voice-over dan motion. Tugasan analisis sahaja, skrip sahaja atau B-roll statik kekal mengikut skop asal; jangan paksa menghasilkan video.
+- Selepas plan diluluskan, bina komposisi setakat yang diperlukan untuk menghasilkan **gambar sebenar storyboard**. Tunjukkan contact sheet dan gambar PNG/JPG yang boleh dibuka, bernombor mengikut scene/beat. Sertakan masa atau julat masa, teks skrin, ayat dialog/VO berkaitan dan nota ringkas gerakan yang dirancang. Masa anggaran mesti dilabel; jangan reka timecode footage.
+- “Frame storyboard” ialah gambar wakil bagi setiap scene/beat, bukan semua frame pada kadar fps video. Liputi keseluruhan aliran video; tambah gambar untuk perubahan layout penting. Video panjang boleh dibahagi kepada beberapa helaian dengan nombor yang bersambung.
+- Gunakan aset sebenar serta layout, warna, font dan saiz projek yang dirancang. Jadual teks, penerangan visual atau prompt imej sahaja **bukan** gambar storyboard. Jangan render MP4 dahulu untuk mengekstrak storyboard daripadanya; ambil still terus daripada komposisi pada masa yang dipilih. Jika tools tidak boleh menghasilkan gambar, jelaskan had dan sediakan handoff; jangan dakwa storyboard sudah ditunjukkan atau diluluskan.
+- **BERHENTI selepas menunjukkan storyboard.** Minta student semak frame dan balas **“ok storyboard”** atau kelulusan jelas yang setara untuk versi yang dipaparkan. “Ok” pada peringkat plan hanya membenarkan bina komposisi dan storyboard, bukan render video. Jangan anggap diam, fail dimuat naik atau permintaan asal “buat video” sebagai kelulusan storyboard.
+- Jika student minta perubahan, ubah frame/bahagian yang berkaitan, kekalkan bahagian lain, kemudian tunjuk storyboard versi baharu dan tunggu kelulusan semula. Rekod versi dan frame yang diluluskan. Jangan render video sementara masih ada pembetulan storyboard yang belum disahkan.
+- Selepas storyboard diluluskan, render preview video daripada komposisi yang sama. Gambar statik tidak membuktikan motion, pacing, lip-sync atau audio sudah betul; semak perkara tersebut pada preview video. Jika pembetulan selepas itu mengubah visual yang diluluskan, tunjuk frame terjejas dan dapatkan pengesahan semula sebelum render versi video baharu. Pembaikan teknikal yang mengekalkan visual diluluskan boleh diteruskan dalam skop pembetulan yang diminta.
+- Peraturan ini mengatasi urutan lama yang terus daripada build kepada render video dalam contoh teknikal di bawah. Render still PNG/JPG untuk storyboard dibenarkan sebelum kelulusan; render video, termasuk preview MP4, animatic video dan export akhir, menunggu kelulusan storyboard.
+- Dalam ChatGPT / Claude Chat, hasilkan gambar jika tools tersedia. Jika pelaksanaan berpindah ke Codex / Claude Code, pindahkan brief, aset, storyboard terkini dan rekod kelulusan; jangan anggap sejarah chat lain tersedia. Jika komposisi pelaksanaan berbeza daripada storyboard yang diluluskan, tunjuk frame baharu dahulu. Skill `storyboard-frames` boleh digunakan apabila benar-benar tersedia; ketiadaan skill itu tidak menggugurkan langkah storyboard.
+
 ---
 
 # VGC Master Knowledge
 
-Versi gabungan 1.0 · 2 Oktober 2026
+Versi 2027 · 24 Disember 2026 (asas: versi gabungan 1.0 · 2 Oktober 2026)
+
+> **Apa yang baharu dalam versi 2027:** Bahagian 0 *VGC Editing Rules 2027* ditambah di hadapan (cut & trim, retake,
+> composition, audio, Copy DNA dengan semakan komponen). Bahagian lama yang bercanggah sudah dikemas kini dan ditanda
+> **[2027]**. Setup teknikal diselaraskan dengan Core Setup (14 komponen) dan Advanced Setup (18 komponen).
 
 Satu fail rujukan untuk ChatGPT, Claude Chat, Claude Code dan Codex. Empat bahan sumber digabungkan sepenuhnya, bukan diringkaskan. Formula, contoh, sistem editing, checklist dan template input dikekalkan. Penyesuaian hanya pada nota platform, rujukan fail dalaman dan kebergantungan kit lama.
 
@@ -19,14 +39,280 @@ Satu fail rujukan untuk ChatGPT, Claude Chat, Claude Code dan Codex. Empat bahan
 - ChatGPT / Claude Chat boleh membantu plan, skrip dan brief mengikut tools yang tersedia. Claude Code / Codex boleh plan serta build, edit dan render apabila akses workspace dan tools disahkan.
 - Skill optional, bukan syarat setup. Contoh kit, template, warna, font, saiz, angka dan style dalam sumber bukan fail/aset yang automatik tersedia. Ikut brief serta visual direction pilihan; baca bahagian berkaitan sebelum bertindak.
 - Gunakan formula marketing tepat seperti sumber. Jangan cipta langkah rasmi TCS, testimoni, harga, offer atau dakwaan hasil. Semak hak aset dan lesen semasa sebelum digunakan.
+- **Baca Bahagian 0 dahulu.** Jika arahan lama bercanggah dengan Bahagian 0, Bahagian 0 yang diikut melainkan student memberi arahan lain.
 - Label [DIPERIKSA] merujuk projek sumber sahaja. Jangan claim project student, audio atau render sudah lulus tanpa bukti sebenar. Penggabungan fail tidak menjamin hasil sama untuk setiap model.
 
 ## Kandungan
 
+0. [VGC Editing Rules 2027](#editing-rules-2027)
 1. [Video & Marketing](#video-marketing)
 2. [Editing System](#editing-system)
 3. [Quality Checklist](#quality-checklist)
 4. [Template Input Student](#student-input-template)
+
+---
+
+<a id="editing-rules-2027"></a>
+
+# Bahagian 0: VGC Editing Rules 2027 (shortcut wajib)
+
+Kemas kini · 24 Disember 2026. Bahagian ini ialah ringkasan peraturan editing yang sudah terbukti dalam projek VGC
+sepanjang 2026. **Baca bahagian ini dahulu sebelum mengedit apa-apa video.** Jika ada arahan lama dalam Bahagian 1–4
+yang bercanggah, **Bahagian 0 yang diikut**, melainkan student memberi arahan lain secara jelas.
+
+Tujuan: hasil edit pertama terus nampak kemas dan profesional, tanpa student perlu membetulkan perkara asas.
+
+## 0.1 Aliran kerja ringkas
+
+```
+Semak bahan → Cut list (senyap, ulangan, retake) → student approve cut → Plan → approve plan
+→ Storyboard V1 → Refine (analogi, B-roll) → Storyboard V2 → "ok storyboard"
+→ Render V1 → Refine → V2 / V3 → Export akhir
+```
+
+- Langkah **cut list** ialah langkah baharu. Ia berlaku sebelum plan visual, kerana masa setiap ayat berubah selepas
+  dipotong.
+- Peraturan kelulusan storyboard (di atas) masih terpakai sepenuhnya: **tiada render video sebelum "ok storyboard"**.
+- Untuk projek dalam environment cloud/GitHub, nyatakan di awal di mana fail akan disimpan dan di mana render akan
+  berjalan. GitHub menyimpan projek; ia tidak merender video.
+
+## 0.2 Cut & trim: buang senyap, ambil take terakhir
+
+Matlamat: video terasa laju dan padat, tetapi tiada perkataan yang terpotong dan maksud tidak berubah.
+
+**A. Cari sempadan perkataan dengan betul**
+- Guna transkrip peringkat perkataan (contoh Faster Whisper) untuk **teks** sahaja.
+- Ambil titik potong daripada **envelope tenaga audio** (tetingkap 10–20 ms), bukan daripada timestamp Whisper.
+  Timestamp Whisper kerap tersasar 0.2–0.3 s dan boleh meninggalkan hujung perkataan (contoh bunyi "-o" daripada
+  "video") atau awal perkataan seterusnya.
+- Potong di dalam lembah senyap (lebih kurang < −50 dB sebelum perkataan pertama), dengan fade 25–80 ms.
+  **Jangan sekali-kali potong di tengah perkataan.**
+
+**B. Senyap dan jeda**
+
+| Jenis | Sasaran |
+|---|---|
+| Jeda antara ayat (iklan / reel) | ~0.2 s |
+| Jeda kecil dalam ayat | ~0.14 s |
+| Jeda antara ayat (tutorial / long-form) | ~0.3–0.4 s |
+| Senyap sebenar yang dipotong | di bawah lebih kurang −38 dBFS |
+| Jeda sengaja untuk penekanan (sebelum punchline) | kekalkan, tanda dalam cut list |
+
+- Buang juga: "erm", "aaa", permulaan palsu (false start), batuk, nafas panjang, filler yang ditahan lama dan
+  cerita sampingan yang tiada kaitan. Nafas pendek yang natural boleh kekal.
+- **Jangan percepatkan suara** dan jangan ubah pitch. Kelajuan datang daripada membuang senyap, bukan memampatkan
+  suara.
+- Bina **peta masa lama → baharu** (monotonic) supaya sari kata, grafik dan SFX ikut bergerak selepas dipotong.
+
+**C. Ayat berulang dan retake**
+- Bandingkan transkrip untuk ayat yang hampir sama (contoh 3–5 perkataan pertama sama, atau maksud sama disebut
+  semula). Ini biasanya retake.
+- **Default: ambil take terakhir yang lengkap**, kerana biasanya itu versi yang sudah dibetulkan penyampai.
+- Pilih take lebih awal hanya jika ia jelas lebih baik (lebih lancar, tiada tersasul, sebutan lebih jelas). Tulis
+  sebabnya dalam cut list.
+- Jangan cantum separuh take A dengan separuh take B, kecuali titik cantum jatuh dalam senyap yang bersih dan nada
+  suara sepadan.
+- Ayat yang diulang **sengaja** untuk penekanan ("Senang. Senang sangat.") bukan retake; kekalkan.
+
+**D. Cut list sebelum memotong**
+Tunjuk jadual ini kepada student dan tunggu kelulusan:
+
+| # | Masa asal | Apa dibuang | Sebab | Take dipilih |
+|---|---|---|---|---|
+| 1 | 00:12.4–00:15.9 | "Okey, jap, saya ulang…" | Retake | Take 2 (terakhir) |
+| 2 | 00:31.0–00:33.2 | Senyap 2.2 s | Dead air | — |
+
+**E. Selepas memotong**
+- Transkrip semula audio yang sudah dipotong. Semak tiada serpihan perkataan, tiada ayat berulang yang tertinggal
+  dan maksud setiap claim masih sama.
+- Dengar setiap titik potong, khususnya perkataan pertama dan terakhir setiap ayat.
+
+**Pengecualian**
+- Student kata footage "dah siap potong, jangan trim": hormati. Buang hanya dead air yang jelas, selepas bertanya.
+- **Tutorial rakaman skrin:** jangan buang langkah yang student perlu nampak. Masa menunggu yang panjang (contoh
+  AI sedang loading) boleh dipendekkan, tetapi jangan sorok hasil atau error yang menjadi pengajaran.
+- Kerja **retouch** (zoom, ring, label pada tutorial sedia ada): jangan ubah durasi langsung.
+
+## 0.3 Composition profesional dari draf pertama
+
+**Muka ialah hero**
+- Tiada teks, kad atau elemen menutup muka atau mulut. Jejak (track) kedudukan muka dan dagu sepanjang video.
+- Sari kata diletakkan **di bawah dagu** (dagu + ~40 px), dikira mengikut kedudukan dagu tertinggi dalam tempoh
+  sari kata itu, atau **di belakang kepala** menggunakan cut-out.
+- Video talking-head VGC lazimnya **berakhir pada muka penyampai**, dengan satu caption tenang di bawah dagu; tiada
+  end card melainkan diminta.
+- Jangan tutup logo klien, banner jenama atau skrin hasil (output) dalam footage. Itu bukti dan trust.
+
+**Safe zone (9:16, 1080×1920)**
+- Teks atas ≥ ~250 px; bahagian bawah sebarang caption ≤ ~1470 px; tepi ≥ 60 px.
+- Tiada perkara penting pada x > 960 untuk y 1000–1700 (rel butang kanan).
+- Feed Facebook memotong 9:16 kepada 4:5 (y 285–1635); semak juga kawasan ini.
+- Lukis overlay safe zone pada frame QC sahaja, bukan dalam fail akhir.
+
+**Kamera tenang, eye line tetap**
+- Setiap zoom in/out berpaksi pada **mata**: kedudukan y mata sama sebelum, semasa dan selepas zoom.
+- Default ialah glide lembut (ease `sine.inOut`). Kelajuan ikut emosi: ayat bertenaga ~1 s, ayat lembut drift 3–4 s.
+- Dalam 9:16 dan 1:1, separuhkan julat zoom; tiada snap punch-in, shake atau potongan framing mengejut, melainkan
+  student minta gaya "punchy".
+- 16:9: penyampai di tengah secara default, ke tepi hanya bila ada panel. 9:16: penyampai boleh beralih kiri / tengah
+  / kanan ikut beat, dan teks diletakkan di sisi yang kosong.
+- Ubah saiz shot (wide / medium / close) pada permulaan ayat supaya tidak membosankan.
+
+**Satu titik fokus, warna tenang**
+- Satu hero bergerak pada satu masa; elemen lain statik atau bergerak bersebab.
+- Palet terhad, satu accent sahaja. Elak warna-warni, contrast melampau dan gerakan berterusan di tepi frame
+  (penonton cepat penat mata).
+
+**Caption mesti jelas**
+- Gradient caption guna stop yang **cerah** sahaja. Warna gelap/tepu simpan untuk ring dan ikon.
+- Beri bayang lembut pada elemen induk, contoh
+  `drop-shadow(0 2px 6px rgba(0,0,0,.34)) drop-shadow(0 6px 26px rgba(0,0,0,.5))`. Elak bayang offset keras.
+- Snapshot setiap beat caption dan zoom pada kata kunci sebelum render.
+
+**Grade footage tidak diusik**
+- Tiada scrim, vignette, dimming atau lapisan warna (light leak, gradient) di atas penyampai. Glow dan accent
+  diletakkan di **belakang** cut-out sahaja.
+- Cut-out (matte) dibina terus daripada piksel sumber (Y/U/V asal, tag BT.709), dan hanya dipaparkan semasa ada
+  sesuatu di belakang kepala. Bandingkan crop muka dengan footage asal sebelum render.
+- Footage iPhone HLG/HDR mesti ditukar ke SDR BT.709 **sebelum** dimasukkan (satu klip HLG boleh menjadikan seluruh
+  render HDR dan grade nampak lain). Pada Mac, `avconvert` paling hampir dengan rupa di iPhone. Render dalam SDR dan
+  sahkan dengan ffprobe.
+- "Tukar palet" bermaksud warna teks, sari kata dan grafik, **bukan** grade footage.
+
+**B-roll dan skrin**
+- B-roll penuh skrin mengisi **100% frame** dengan sedikit tilt 3D perspektif dan drift; tepi satah tidak boleh
+  kelihatan. Elak kad kecil di atas pentas gelap.
+- Tutorial langkah demi langkah: langkah yang sudah kelihatan di skrin diberi **zoom + ring + tag kecil**, bukan
+  dibina semula sebagai animasi. Pentas grafik penuh hanya untuk konsep yang skrin tidak boleh tunjuk (perbandingan,
+  sebab, tips). Lebih kurang satu pentas setiap 2 minit, ditambah chapter card.
+- Ring highlight memilih **satu item pada satu masa**.
+
+**Rahsia dan privasi**
+- Kaburkan kunci API, token, signed URL, e-mel, nombor telefon, nama klien, nombor kad/IC dan pautan akses peribadi.
+  Imbas semua frame skrin (OCR jika boleh) sebelum serahan.
+
+**Semakan wajib sebelum dan selepas render**
+- Sebelum storyboard: semakan HyperFrames (lint/check) lulus; semakan layout: tiada elemen bertindih, label tidak
+  lari daripada sasaran, tiada teks keluar frame atau di atas muka. Semak frame **tengah-tween**, bukan hanya frame
+  yang sudah mendarat.
+- Selepas render: ambil sampel seluruh video pada ~4 fps; mana-mana pentas yang kosong/gelap lebih 1 s ialah defect.
+  Baca dump teks semua caption untuk salah eja dan nama jenama tertukar (contoh "cloud" lawan "Claude").
+- Jika defect ditemui selepas render: **hentikan render, betulkan, hasilkan semula storyboard untuk semua versi
+  (16:9, 9:16 dan lain-lain) yang terjejas, tunggu "ok", baru render semula.**
+
+## 0.4 Audio: suara asal tidak diusik
+
+- **Default: jangan proses suara penyampai.** Tiada denoise, EQ, kompresi atau limiter. Hanya satu gain linear untuk
+  puncak sekitar −1 dBFS. Semak polariti L/R (sesetengah rakaman ada kanal terbalik yang hilang bila dicampur mono).
+- Proses suara hanya jika student minta dan sudah dengar perbandingan A/B. Rantaian dalam §6.1 kekal sebagai rujukan
+  untuk kes itu sahaja.
+- Muzik di bawah suara, boleh didengar tetapi tidak bersaing: lebih kurang **11–20 dB** di bawah suara, diduck semasa
+  bercakap. Track yang dibekalkan biasanya kuat (contoh −9 hingga −11 LUFS); kecilkan dahulu.
+- SFX: guna sampel pustaka berlesen yang sebenar. Satu SFX untuk satu peristiwa visual. Whoosh/swoosh paling banyak
+  ~4 seminit dan hanya untuk chapter card atau perubahan besar; selebihnya klik, pop, tick, thud, keyboard. Jenis yang
+  sama tidak lebih dua kali berturut-turut.
+- Video jualan / authority: elak bunyi "comel" atau magis (chime, sparkle, ting berlebihan). Guna low hit, thud,
+  klik, shutter, stamp.
+
+## 0.5 Copy DNA: daripada reference kepada hasil yang sama rupa
+
+Bila student memberi video rujukan dan kata "nak macam ni", tujuannya ialah **bahasa visual yang sama**. Versi
+"ambil prinsip sahaja" yang menghasilkan gaya berbeza sudah pernah ditolak. Yang tidak disalin ialah footage, logo,
+suara, muzik, teks dan branding pihak lain.
+
+**Langkah 1: Dapatkan dan probe reference**
+- Muat turun hanya untuk kajian, jika dibenarkan (contoh `yt-dlp`). Probe: resolusi, fps, durasi, nisbah.
+
+**Langkah 2: Kaji editing**
+- Sampel frame ~10 fps untuk segmen penting dan contact sheet setiap 0.5 s untuk keseluruhan video.
+- Catat dalam `DNA_REPORT.md`:
+
+| Aspek | Apa diukur |
+|---|---|
+| Pacing | Purata panjang shot, potong pada beat muzik atau perkataan, jeda antara ayat |
+| Hook 0–3 s | Apa muncul pada frame pertama, bila suara masuk |
+| Caption | Kelas font (grotesk, serif, condensed), saiz sebagai % lebar frame, kedudukan, huruf besar/kecil, warna, bayang, cara masuk |
+| Layout | Susunan setiap beat, framing dan cropping penyampai, ruang kosong |
+| Transisi | Jenis dan tempoh, berapa keluarga transisi |
+| B-roll | Nisbah B-roll lawan muka, penuh skrin atau kad |
+| Penutup | End card, CTA, atau tamat pada muka |
+| Audio | BPM, hit pada potongan, jenis SFX |
+
+**Langkah 3: Kaji motion**
+- **2D atau 3D sebenar?** Bandingkan beberapa frame berturutan. Jika objek bertukar perspektif, menghalang satu sama
+  lain mengikut kedalaman atau pencahayaan berubah ikut sudut, itu 3D sebenar. Jika hanya skala dan kedudukan
+  berubah, itu 2D. **Scale rata bukan 3D**; jangan dakwa 3D jika tidak dibina dengan 3D.
+- Catat easing (snap atau glide), gerakan kamera (push, whip, tilt, orbit), masking/cut-out (teks di belakang
+  kepala), partikel, carta, ikon beranimasi, glitch dan light leak.
+
+**Langkah 4: Peta teknik → komponen**
+
+| Teknik dalam reference | Komponen | Setup |
+|---|---|---|
+| Potong, trim, mux, tukar HDR, contact sheet | FFmpeg | Core |
+| Sari kata automatik dengan masa perkataan | Faster Whisper + SoundFile + NumPy (envelope tenaga) | Core |
+| Teks kinetik, bentuk 2D, slide, blur-in, satah tilt perspektif | HyperFrames + GSAP | Core |
+| Render HTML ke MP4 | HyperFrames + Chromium + Node.js | Core |
+| Analisis frame, sampel warna, pengesanan shot | OpenCV + Pillow + NumPy | Core |
+| Penapis audio dalam skrip | SciPy | Core |
+| Slide/PDF sebagai B-roll | pypdf | Core |
+| Carta statik | Matplotlib | Core |
+| Objek, kamera dan pencahayaan 3D sebenar | Three.js | Advanced |
+| Ikon / ilustrasi vektor beranimasi | Lottie | Advanced |
+| Carta / data yang bergerak | D3.js | Advanced |
+| Teks di belakang kepala, tukar latar, mask orang | MediaPipe / segmentasi | Advanced |
+
+**Langkah 5: Semak komponen dah ada ke belum**
+- Jalankan semakan versi sebelum merancang: Node.js (≥ 22.19 untuk HyperFrames), `ffmpeg -version`, versi HyperFrames,
+  import modul Python (faster_whisper, numpy, scipy, PIL, cv2, soundfile, pypdf, matplotlib), dan pakej projek
+  (gsap, three, lottie, d3, mediapipe) jika diperlukan.
+- Laporkan kepada student dalam jadual: **komponen · ada / tiada · versi · diperlukan untuk teknik apa.**
+- Pasang **hanya yang tiada**, selepas student setuju. Dalam environment cloud, pastikan akses network penuh (model
+  Faster Whisper ialah muat turun besar).
+- Jika komponen tidak boleh dipasang: beritahu student, cadangkan alternatif terdekat dan labelkan perbezaannya.
+  Jangan palsukan kesan.
+
+**Langkah 6: Peta beat reference → beat skrip student**
+- Setiap beat reference dipadankan kepada satu ayat/beat dalam skrip atau footage student. Satu objek hero setiap beat;
+  jangan timbun elemen di atasnya.
+- Padankan font dengan font berlesen terbuka yang paling hampir (contoh grotesk → Inter Tight; Didone → Bodoni Moda)
+  dan nyatakan padanan itu dalam README.
+
+**Langkah 7: Storyboard banding**
+- Letak frame reference **bersebelahan** dengan frame storyboard pada 3–4 beat yang sepadan (helaian `BANDING`).
+  Semak saiz teks dan objek, latar, framing dan cropping, serta tahap UI/clutter.
+- Jika tidak nampak sama, baiki sebelum tunjuk kepada student.
+
+**Langkah 8: Break pattern**
+- Baca log video. Jangan ulang hero effect video sebelumnya (orbit kad, takeover warna, mockup telefon dan lain-lain)
+  melainkan diminta; beri setiap video sekurang-kurangnya satu konsep tandatangan baharu.
+
+## 0.6 Prompt shortcut untuk student
+
+Salin dan tampal bersama footage:
+
+```
+Edit footage ni ikut VGC Editing Rules 2027 (Bahagian 0 dalam knowledge).
+1. Transcribe, buat cut list (senyap, filler, ayat berulang, ambil take terakhir). Tunjuk dulu, jangan potong lagi.
+2. Lepas saya approve cut, buat plan visual 3–5 baris.
+3. Lepas approve plan, buat storyboard. Pastikan caption bawah dagu, safe zone, grade tak diusik, suara tak diproses.
+4. Jangan render video sebelum saya balas "ok storyboard".
+[Jika ada reference] Kaji editing dan motion reference ni, senaraikan komponen yang perlu, semak mana yang
+dah install, dan tunjuk storyboard banding dengan reference.
+```
+
+## 0.7 Semakan 60 saat sebelum hantar storyboard
+
+- [ ] Cut list sudah diluluskan; tiada ayat berulang atau serpihan perkataan.
+- [ ] Jeda antara ayat ikut sasaran (§0.2 B).
+- [ ] Tiada elemen di atas muka atau mulut; caption di bawah dagu atau di belakang kepala.
+- [ ] Semua teks dalam safe zone (termasuk crop 4:5).
+- [ ] Zoom berpaksi pada mata; tiada snap atau shake dalam 9:16/1:1 (melainkan diminta).
+- [ ] Grade dan warna kulit sama dengan footage asal; tiada overlay di atas penyampai.
+- [ ] Suara asal tidak diproses; muzik di bawah suara.
+- [ ] Tiada elemen bertindih atau label lari, termasuk pada frame tengah-tween.
+- [ ] Rahsia dan maklumat peribadi sudah dikaburkan.
+- [ ] (Copy DNA) Helaian banding reference lawan storyboard sudah disemak; komponen yang diperlukan sudah ada.
 
 ---
 
@@ -166,9 +452,9 @@ Bezakan apa yang telah diperiksa:
 
 Lampiran video diterima tidak semestinya seluruh video serta audio telah dianalisis. Jika alat tidak boleh membuka media, beritahu dan minta transkrip/frame atau analisis melalui alat lain yang sesuai. Jangan mencipta timecode. Bezakan timecode footage asal daripada timeline hasil edit.
 
-### C. Reference → keputusan editing
+### C. Reference → keputusan editing [2027]
 
-Ambil prinsip: pacing, hierarchy, susunan layout, jenis caption dan fungsi motion. Jangan salin logo, suara, muzik, footage atau UI pihak lain. Satu reference boleh sesuai untuk hook tetapi tidak sesuai untuk isi penerangan. Terangkan padanan kepada video ini.
+Ikut aliran Copy DNA dalam [§0.5](#editing-rules-2027): kaji editing, kaji motion, peta teknik kepada komponen, semak komponen sudah dipasang, kemudian storyboard banding dengan reference. Padankan **bahasa visual** reference (saiz teks, latar, framing, cropping, pacing, transisi, gerakan), bukan sekadar prinsip umum. Yang tidak disalin: logo, suara, muzik, footage, teks dan UI pihak lain. Satu reference boleh sesuai untuk hook tetapi tidak sesuai untuk isi penerangan. Terangkan padanan kepada video ini.
 
 Jaga maksud asal ketika mencadangkan cut. Jangan buang syarat penting sehingga claim berubah. Jika pengguna mahu analisis sahaja, jangan memotong atau menulis semula brief secara automatik.
 
@@ -204,7 +490,9 @@ BOLEH DIUBAH (cut jika dibenarkan, B-roll, layout, motion):
 BEAT MAP (dialog → visual → caption → cue; masa hanya jika disahkan):
 AUDIO (suara sendiri/TTS diluluskan, soundtrack dan SFX procedural melalui kod, tahap keutamaan):
 LARANGAN (claim, data peribadi, aset reference, perkara tidak dibenarkan):
-OUTPUT (MP4, projek boleh edit, fail QC, nota kekurangan):
+STORYBOARD (contact sheet + gambar scene/beat bernombor, masa, teks skrin, dialog/VO):
+KELULUSAN STORYBOARD (versi, frame dan pengesahan jelas student; belum lulus = jangan render video):
+OUTPUT (storyboard diluluskan, MP4 selepas kelulusan, projek boleh edit, fail QC, nota kekurangan):
 DEFINISI SIAP (semakan visual, teks, audio dan fail output):
 
 Baca bahagian relevan dalam Master Knowledge ini dan visual direction yang diberi.
@@ -212,6 +500,9 @@ Hanya baca SKILL.md jika pengguna memilih skill optional yang benar-benar tersed
 Sahkan semua aset boleh diakses di sini; lampiran dalam app lain tidak
 automatik tersedia dalam platform pelaksanaan lain. Jangan menimpa fail asal.
 Jika maklumat penting hilang, tanya sebelum mereka-reka.
+Selepas plan diluluskan, tunjuk gambar storyboard dahulu dan berhenti.
+Tunggu “ok storyboard” atau kelulusan jelas yang setara untuk versi itu sebelum render video.
+Jika storyboard perlu diubah, tunjuk versi baharu dan tunggu pengesahan semula.
 ```
 
 ### G. Review → revision
@@ -281,7 +572,7 @@ Nombor dalam dokumen ini ialah **titik mula**, bukan peraturan mutlak. Ubah ikut
 ## 1. Aliran kerja
 
 ```
-Input → Pemeriksaan footage → Perancangan edit → Bina → Preview → Semakan → Pembetulan → Export → Serahan
+Input → Pemeriksaan footage → Perancangan edit → Approve plan → Bina komposisi → Gambar storyboard → Approve storyboard → Preview video → Semakan → Pembetulan → Export → Serahan
 ```
 
 ### 1.1 Input [DIPERIKSA]
@@ -303,12 +594,17 @@ Guna [Template Input Student](#student-input-template) untuk mengumpul semua ini
 5. **Transkrip peringkat perkataan** (word-level timestamps). Beri model ASR senarai istilah penting video supaya
    ejaan istilah betul. Jika sesuatu perkataan masih kabur selepas transkrip semula, **jangan teka** dalam sari kata;
    tandakan dan tanya penyampai.
-6. **Rujukan gaya (jika ada):** ambil sampel frame setiap 0.5–1 s, anggar tempo muzik, catat saiz teks, jenis
-   transisi dan kekerapan perubahan visual. Kajian sahaja; jangan benamkan apa-apa daripada rujukan.
+6. **Rujukan gaya (jika ada):** ikut §0.5. Sampel frame ~10 fps untuk segmen penting dan contact sheet setiap 0.5 s,
+   anggar tempo muzik, catat saiz teks, jenis transisi, kekerapan perubahan visual, 2D atau 3D sebenar, dan komponen
+   yang diperlukan. Kajian sahaja; jangan benamkan footage, suara, muzik atau logo daripada rujukan. [2027]
+7. **Cut list [2027]:** kesan senyap, filler, ayat berulang dan retake (lihat §0.2). Tunjuk cut list dan tunggu
+   kelulusan sebelum memotong.
 
-> **Peraturan footage [DIPERIKSA]:** Jika penyampai menyerahkan footage yang sudah dipotong, gunakan keseluruhannya.
-> Jangan trim atau potong ayat melainkan diminta. Hanya buang dead air jika memang ada jeda panjang (contoh > 0.3 s)
-> dan pemilik bersetuju.
+> **Peraturan footage [2027]:** Footage mentah dipotong secara default mengikut §0.2: senyap antara ayat ~0.2 s
+> (iklan) atau ~0.3–0.4 s (tutorial), filler dan retake dibuang, take terakhir yang lengkap dipilih. Semua potongan
+> ditunjuk dalam cut list dan diluluskan dahulu. Jika penyampai kata footage sudah siap dipotong, gunakan
+> keseluruhannya; buang hanya dead air yang jelas selepas bertanya. Jangan sekali-kali buang syarat penting sehingga
+> maksud claim berubah.
 
 ### 1.3 Perancangan edit (edit brief) [DIPERIKSA]
 Tulis brief ringkas sebelum membina apa-apa:
@@ -334,21 +630,23 @@ Tulis brief ringkas sebelum membina apa-apa:
 6. **Semakan kejujuran** (lihat §10).
 7. **Semak log video lama** supaya hook, layout dan metafora tidak berulang (lihat §5.7).
 
-Ringkaskan pelan dalam 3–5 baris kepada pemilik video sebelum membina.
+Ringkaskan pelan dalam 3–5 baris kepada pemilik video dan tunggu kelulusan sebelum membina komposisi. Kelulusan ini untuk bina komposisi dan gambar storyboard sahaja; render video menunggu kelulusan storyboard.
 
 ### 1.4 Bina [DIPERIKSA]
 - **Semua masa dikunci pada timestamp perkataan**, bukan saat yang ditaip tangan. Contoh: grafik "langkah 2" muncul
   pada permulaan perkataan "kedua", bukan pada 12.40 s. Bila VO atau transkrip berubah, grafik, sari kata dan SFX
   ikut bergerak sendiri.
+- **[2027]** Teks daripada ASR, tetapi **titik potong dan hit visual daripada envelope tenaga audio** (10–20 ms).
+  Timestamp ASR boleh tersasar 0.2–0.3 s. Cetak envelope di sekitar setiap potongan dan potong di dalam lembah senyap.
 - Simpan semua anchor masa dalam **satu fail sumber masa** yang dibaca oleh visual *dan* audio.
 - Bina komponen boleh guna semula (tajuk, chip, kad, kapsyen, kamera) sekali, kemudian tulis babak baharu untuk setiap
   video. Guna semula komponen, bukan koreografi.
 
-### 1.5 Preview [DIPERIKSA]
-1. Render beberapa **still** pada frame penting dahulu (skala rendah).
-2. Render **preview separuh resolusi** untuk keseluruhan video.
-3. Untuk video panjang (tutorial), buat **animatic** dahulu: babak kasar + timecode + kapsyen, dengan masa anggaran,
-   sebelum menjana VO atau memperincikan grafik.
+### 1.5 Storyboard → kelulusan → preview video [ALIRAN VGC DIKEMAS KINI]
+1. Hasilkan **gambar still PNG/JPG** yang mewakili setiap scene/beat terus daripada komposisi. Tunjuk contact sheet dan gambar bernombor yang cukup jelas untuk semak teks, visual, layout dan safe area; sertakan masa serta dialog/VO berkaitan. Label masa anggaran jika belum disahkan.
+2. **Berhenti dan tunggu student approve storyboard.** Balasan “ok storyboard” atau kelulusan jelas yang setara mesti merujuk versi yang ditunjukkan. Jika ada pembetulan, ubah bahagian berkaitan, tunjuk versi baharu dan tunggu pengesahan semula. Jangan render video dahulu.
+3. Selepas kelulusan, render **preview separuh resolusi** untuk keseluruhan video menggunakan komposisi yang diluluskan. Semak motion, pacing dan audio pada video sebenar; kelulusan gambar tidak bermaksud semakan video sudah lulus.
+4. Untuk video panjang (tutorial), tunjuk storyboard keseluruhan dalam helaian yang mudah disemak. **Animatic video** juga hanya dibuat selepas kelulusan storyboard. Persetujuan penggunaan dan kos VO kekal perlu sebelum menjana VO berbayar.
 
 ### 1.6 Semakan [DIPERIKSA]
 - **Contact sheet seluruh video** setiap 0.5–1.5 s.
@@ -358,11 +656,14 @@ Ringkaskan pelan dalam 3–5 baris kepada pemilik video sebelum membina.
 - Senarai penuh ada dalam [Quality Checklist](#quality-checklist).
 
 ### 1.7 Pembetulan [DIPERIKSA]
-- Betulkan, render semula bahagian itu, kemudian semak semula frame yang sama.
+- Betulkan bahagian yang diminta. Jika visual berubah, tunjuk gambar storyboard bahagian terjejas dan tunggu pengesahan semula sebelum render video baharu. Selepas render, semak semula frame dan segmen video yang sama.
 - Simpan versi lama (v1, v2…) dalam folder arkib; jangan tulis ganti.
 - Catat setiap maklum balas dan apa yang diubah dalam fail nota perubahan.
 
 ### 1.8 Export dan serahan [DIPERIKSA]
+
+Prasyarat: storyboard versi terkini sudah diluluskan dan preview video sudah disemak. Jangan gunakan langkah export ini untuk melangkau kelulusan storyboard.
+
 1. Render video **tanpa audio** dari alat grafik.
 2. Hasilkan **audio master** berasingan (suara + muzik + SFX).
 3. **Mux** kedua-duanya dengan ffmpeg ke fail akhir (tetapan dalam §7.4).
@@ -401,8 +702,9 @@ Prinsip yang diperiksa:
 ### 2.2 Contrast dan readability
 - [CADANGAN] Sasarkan nisbah contrast minimum **4.5:1** untuk teks kecil dan **3:1** untuk teks besar (panduan WCAG).
   Semak `[TEXT_COLOR]` atas `[BACKGROUND_COLOR]`, `[SURFACE_COLOR]` dan atas footage.
-- [DIPERIKSA] Teks di atas footage perlukan sokongan: gradient gelap lembut di atas/bawah frame, bayang lembut pada teks,
-  atau plat di belakang kapsyen bila pakaian atau latar bercorak.
+- [2027] Teks di atas footage perlukan sokongan: gunakan **bayang lembut pada teks** dan stop gradient yang cerah.
+  Jangan letak scrim, gradient gelap atau vignette di atas penyampai (ia mengubah grade). Band gelap hanya dibenarkan
+  di atas pentas UI/grafik, bukan di atas footage penyampai.
 - [DIPERIKSA] Uji teks pada skrin telefon sebenar, bukan hanya di monitor.
 
 ### 2.3 Warna footage [DIPERIKSA]
@@ -410,6 +712,11 @@ Prinsip yang diperiksa:
   split-grade) dicuba dan **ditolak**: penyampai tenggelam dan warna kulit jadi tidak natural.
 - Yang dibenarkan: penukaran teknikal (HDR→SDR), imbangan antara shot supaya sepadan, dan angkat muka secara lembut
   dengan tone curve.
+- **[2027] Tiada lapisan warna di atas penyampai** (light leak, gradient, glow, dimming). Glow dan accent di belakang
+  cut-out sahaja. Cut-out dibina daripada piksel sumber dengan tag BT.709 dan hanya dipaparkan bila ada sesuatu di
+  belakang kepala.
+- **[2027] HDR:** satu klip HLG dalam projek boleh menjadikan seluruh render HDR. Tukar semua klip HLG ke SDR BT.709
+  dahulu, render dalam SDR, sahkan dengan ffprobe.
 - Selepas render, bandingkan patch warna (dinding, kulit) antara footage asal dan fail akhir. Perbezaan kecil
   (beberapa nilai /255) boleh diterima.
 
@@ -482,14 +789,18 @@ Dua mod, pilih ikut jenis video:
 | Mendatar | 1920×1080, 30 fps | YouTube / tutorial |
 
 [DIPERIKSA] Safe area untuk 9:16 (anggaran, kerana UI platform menutup tepi):
-- Teks kritikal dalam **x ≈ 60–960** dan **y ≈ 250–1500**.
-- Elakkan teks penting di **rel butang kanan** (x > ~960, y ~1100–1650) dan **~400 px bawah**.
+- Teks kritikal dalam **x ≈ 60–960** dan **y ≈ 250–1470** (bahagian bawah caption ≤ ~1470). [2027]
+- Feed Facebook memotong 9:16 kepada **4:5 (y ≈ 285–1635)**; teks penting mesti muat di dalamnya juga. [2027]
+- Elakkan teks penting di **rel butang kanan** (x > ~960, y ~1000–1700) dan **~400 px bawah**.
 - [BELUM DISAHKAN] UI setiap platform berubah dari semasa ke semasa. Semak dengan tangkapan skrin platform semasa atau
   pratonton dalam app sebelum publish.
 - [CADANGAN] Lukis overlay safe area (garisan berwarna terang) pada frame QC; jangan render dalam fail akhir.
 
 ### 4.2 Zon muka dan tangan [DIPERIKSA]
 - Tandakan **zon larangan muka** untuk setiap video (koordinat muka dalam frame). Tiada teks atau kad di atas muka.
+- [2027] Jejak muka dan dagu sepanjang video (bukan satu frame sahaja); kedudukan berubah bila penyampai bergerak
+  atau kamera zoom. Beri jarak ≥ ~25 px antara kad/arc dan kotak muka.
+- [2027] Jangan tutup logo klien, banner jenama atau skrin hasil dalam footage.
 - Tandakan di mana tangan aktif bergerak. Kad boleh menutup tangan atau mikrofon, tetapi tidak semasa gerak isyarat
   penting.
 - Satu titik fokus pada satu masa: penonton patut tahu sama ada perlu lihat muka, teks atau demo.
@@ -518,14 +829,19 @@ Pilih **maksimum 2 layout penerangan** dalam satu video dan beri setiap satu tug
 - Tajuk babak di bahagian atas panel grafik; kandungan di bawahnya; chip di bawah tajuk, bukan di atas gambar.
 
 ### 4.5 Kedudukan sari kata [DIPERIKSA]
-- Muka penuh: paras dada, tengah.
+- Muka penuh: **di bawah dagu** (dagu + ~40 px), tengah; tidak boleh menutup mulut. Kira daripada kedudukan dagu
+  tertinggi dalam tempoh caption itu. [2027]
 - Penyampai dalam kad kecil: betul-betul di atas kad.
 - Babak grafik penuh: di bawah panel grafik, dalam safe area.
-- Alternatif: perkataan sisi kiri/kanan pada paras mata, atau atas kepala bila muka memenuhi kawasan dada.
+- Alternatif: perkataan sisi kiri/kanan pada paras mata, atau **di belakang kepala** dengan cut-out.
+- Bila latar ialah UI/pentas di belakang penyampai cut-out, caption kekal di bawah dagu supaya tidak menutup UI. [2027]
 
 ### 4.6 B-roll dan on-screen text [DIPERIKSA]
 - Preview semua B-roll dahulu; guna hanya yang berkait dengan ayat yang disebut.
 - **Nisbah asal:** crop jenis "cover" sahaja, jangan regang.
+- [2027] B-roll penuh skrin mengisi 100% frame dengan tilt perspektif kecil dan drift; satah cukup besar supaya tepi
+  tidak kelihatan. Elak kad kecil di atas pentas gelap.
+- [2027] Tutorial: langkah yang kelihatan di skrin diberi zoom + ring + tag, bukan dibina semula sebagai animasi.
 - **Bisukan audio B-roll** melainkan audio itu sendiri ialah isi.
 - Jangan guna bahagian klip yang ada kapsyen terbenam.
 - Jangan letak teks di atas artwork produk (produk mesti kekal dikenali).
@@ -558,6 +874,10 @@ Pilih **maksimum 2 layout penerangan** dalam satu video dan beri setiap satu tug
 | Flash (screen blend) | naik 0.04 s, turun ~0.22 s, amplitud 0.2–0.55 | Frame pertama, punchline, perubahan bahagian besar |
 | Exit | 0.1–0.15 s | Keluar mesti lebih cepat daripada masuk |
 
+> **[2027] Kamera tenang:** dalam 9:16 dan 1:1, gantikan punch-in snap dan shake dengan glide `sine.inOut`
+> (~0.8 s), separuhkan julat zoom, dan kekalkan y mata pada kedudukan yang sama ketika zoom. Punch-in dan shake di
+> atas hanya untuk video yang diminta "punchy". Kelajuan zoom ikut emosi ayat.
+
 ### 5.3 Easing [DIPERIKSA]
 - **Snap** (cepat masuk, perlahan berhenti) untuk punch-in.
 - **Back / overshoot** untuk pop dan kad mendarat.
@@ -574,7 +894,8 @@ Pilih **maksimum 2 layout penerangan** dalam satu video dan beri setiap satu tug
 - Penanda "✓" untuk "siap / betul" ialah penanda editorial; jangan jadikan ia seolah-olah jaminan automatik.
 
 ### 5.5 Transisi [DIPERIKSA]
-Pilih **2–3 keluarga transisi** untuk satu video, bukan semua:
+Pilih **2–3 keluarga transisi** untuk satu video, bukan semua. [2027] Elak flash putih dan transisi bentuk kotak
+yang nampak murah; slide bersih, blur-in dan hard cut paling selamat:
 - Hard cut (paling kerap, terutamanya antara layout muka penuh dan grafik)
 - Zoom-through / zoom-blur push
 - Whip pan dengan motion blur
@@ -629,6 +950,10 @@ Pelajaran teknikal daripada audit potongan dalam projek sumber:
 | Soalan kepada penonton | Muka penuh + slam soalan dalam kotak accent |
 
 ### 5.9 End card [DIPERIKSA]
+> **[2027]** Untuk iklan talking-head VGC, default ialah **tamat pada muka penyampai** dengan satu caption tenang
+> di bawah dagu, tanpa end card atau butang CTA, melainkan diminta. Peraturan di bawah untuk video yang memang
+> memerlukan end card.
+
 - Mula **~0.1 s selepas perkataan terakhir**; jangan tutup perkataan terakhir.
 - Tahan **≥ 2–3.5 s**; teks CTA mesti boleh dibaca sekurang-kurangnya 3 s.
 - Teks CTA ditulis **tepat seperti diberi** oleh pemilik; tiada tambahan tawaran, pautan atau janji.
@@ -638,8 +963,11 @@ Pelajaran teknikal daripada audit potongan dalam projek sumber:
 
 ## 6. Sistem audio
 
-### 6.1 Dialog penyampai [DIPERIKSA]
-- **Suara asal penyampai tidak dijana semula.**
+### 6.1 Dialog penyampai [2027]
+- **Suara asal penyampai tidak dijana semula, dan secara default tidak diproses langsung.** Tiada denoise, EQ,
+  kompresi atau limiter; hanya satu gain linear ke puncak ~−1 dBFS. Pemprosesan pernah memecahkan suara yang
+  sebenarnya bersih. Semak polariti L/R.
+- Rantaian pembersihan di bawah hanya digunakan jika student minta dan sudah dengar perbandingan A/B.
 - Imbangkan tahap setiap shot dahulu supaya julat antara klip kecil (dalam projek sumber: daripada ~5 dB kepada < 1 dB).
 - Rantaian pembersihan (titik mula, ubah ikut rakaman):
 
@@ -686,6 +1014,9 @@ Pelajaran teknikal daripada audit potongan dalam projek sumber:
 
 ### 6.4 SFX [DIPERIKSA]
 - **Satu SFX untuk satu peristiwa visual.** Tiada SFX pada setiap perkataan.
+- [2027] Guna sampel pustaka berlesen yang sebenar jika ada. Whoosh paling banyak ~4 seminit, hanya untuk chapter
+  card atau perubahan besar; selebihnya klik, pop, tick, thud. Jenis sama tidak lebih dua kali berturut-turut.
+- [2027] Video jualan / authority: tiada chime, sparkle atau bunyi "comel".
 - Pemetaan asas: whoosh = gerakan pantas / potongan; pop = elemen masuk; tick = item senarai / highlight;
   tap/click = tekanan UI; impact = slam / punchline; ding/chime = ✓ atau logo; riser = masuk ke potongan besar;
   glitch kecil = gangguan corak.
@@ -695,7 +1026,8 @@ Pelajaran teknikal daripada audit potongan dalam projek sumber:
 ### 6.5 Ducking [DIPERIKSA]
 - Ducking dipacu oleh **envelope suara** (bukan keyframe manual): bila suara aktif, muzik turun.
 - Titik mula: muzik **−6 hingga −9 dB** di bawah suara semasa bercakap, menjadikan muzik kira-kira **13–16 dB** di
-  bawah suara. SFX diduck ~−3 dB.
+  bawah suara. [2027] Julat yang diterima dalam projek VGC: 11–20 dB; terlalu rendah (~19–20 dB pada track perlahan)
+  pernah dikomen "tak dengar". SFX diduck ~−3 dB.
 - Semasa end card tanpa suara, muzik boleh dinaikkan semula (contoh +6–7 dB).
 - Semasa klip dengan audionya sendiri dimainkan (contoh video contoh), muzik hampir senyap.
 - Jika muzik ada transient yang menenggelamkan perkataan: buat **"poket suara" multiband** (turunkan muzik lagi dalam
@@ -720,24 +1052,50 @@ Pelajaran teknikal daripada audit potongan dalam projek sumber:
 
 ## 7. Setup teknikal
 
-### 7.1 Tools
+### 7.1 Tools [2027]
 
-| Status | Tool | Fungsi |
+Framework edisi ini ialah **HyperFrames** (HTML/CSS/JS + GSAP dirender ke MP4 oleh Chromium). Remotion dalam nota
+lama ialah konteks projek terdahulu sahaja. Jumlah komponen di bawah ialah struktur modul VGC; sahkan setiap satu
+dengan semakan versi sebenar, jangan anggap sudah dipasang.
+
+**Core Setup (14 komponen):** cukup untuk edit footage, sari kata automatik, motion 2D dan render MP4.
+
+| # | Komponen | Fungsi |
 |---|---|---|
-| **Wajib** | **ffmpeg** | Probe fail, penukaran HDR→SDR, proxy, contact sheet, pengukuran loudness, rantaian audio, mux dan encode akhir |
-| **Wajib** (satu daripada) | **Alat komposisi / render grafik** | Membina babak grafik yang dikunci pada masa. Projek sumber menggunakan **Remotion 4** (video sebagai komponen React, dirender oleh Chrome headless) dan, untuk satu projek, halaman **HTML/CSS/JS** yang direkod frame demi frame dengan browser headless. NLE biasa juga boleh menggunakan sistem ini secara manual [CADANGAN]. |
-| **Wajib** jika guna Remotion | **Node.js 20+** + npm | Menjalankan Remotion |
-| **Wajib** untuk skrip automasi | **Python 3** + numpy + Pillow | Sintesis/mix audio, contact sheet, audit potongan, pengukuran |
-| Optional | **faster-whisper** (model large-v3 untuk BM) | Transkrip peringkat perkataan, dan transkrip semula mix akhir untuk QC. Boleh berjalan pada CPU (int8). |
-| Optional | **scipy** | Penapis audio dalam skrip sintesis |
-| Optional | **rembg** (model segmentasi manusia) | Cut-out penyampai tanpa green screen. Nota diperiksa: pada satu Mac, provider CoreML tergantung; memaksa provider CPU menyelesaikannya. |
-| Optional | **Browser headless** (contoh puppeteer) | Tangkapan skrin UI daripada **salinan tempatan** app, atau merender motion berasaskan HTML |
-| Optional | **Perkhidmatan TTS** | Menjana VO baris demi baris jika tiada rakaman suara |
-| Optional | **Sumber muzik** | Track berlesen, alat penjana muzik, atau muzik yang disintesis sendiri |
-| Optional | `@remotion/google-fonts` | Memuatkan font Google semasa render (perlukan internet semasa render) |
+| 1 | **Node.js + npm/npx** (≥ 22.19) | Menjalankan HyperFrames. Installer lama yang jatuh ke Node 20 tidak cukup. |
+| 2 | **FFmpeg** | Probe, potong, HDR→SDR, proxy, contact sheet, loudness, mux dan encode akhir |
+| 3 | **HyperFrames** | Komposisi, animasi dan render video |
+| 4 | **Chromium** | Browser headless yang merender frame |
+| 5 | **Python 3 + pip** | Skrip automasi |
+| 6 | **NumPy** | Envelope tenaga audio, pengukuran |
+| 7 | **SciPy** | Penapis audio dalam skrip |
+| 8 | **Pillow** | Contact sheet, imej, sampel warna |
+| 9 | **OpenCV** | Analisis frame, pengesanan shot, jejak muka (asas) |
+| 10 | **Faster Whisper** | Transkrip peringkat perkataan (model large-v3 untuk BM; muat turun besar, perlukan network) |
+| 11 | **SoundFile** | Baca/tulis audio untuk analisis |
+| 12 | **pypdf** | Slide/PDF sebagai B-roll |
+| 13 | **Matplotlib** | Carta statik, plot sync |
+| 14 | **GSAP** | Library animasi JavaScript dalam komposisi (dimuatkan oleh projek, bukan aplikasi berasingan) |
+
+**Advanced Setup (18 = Core + 4):** naik taraf daripada Core, bukan pemasangan wajib berasingan. Tiada Blender.
+
+| # | Komponen | Guna bila |
+|---|---|---|
+| 15 | **Three.js** | 3D sebenar: objek, kamera, pencahayaan, kedalaman |
+| 16 | **Lottie** | Ikon dan ilustrasi vektor beranimasi |
+| 17 | **D3.js** | Carta dan data yang bergerak |
+| 18 | **MediaPipe / segmentasi** | Mask orang, teks di belakang kepala, tukar latar |
+
+Optional (bukan sebahagian kiraan 18): perkhidmatan TTS (contoh ElevenLabs), sumber muzik/SFX berlesen, `yt-dlp`
+untuk memuat turun reference bagi kajian, `rembg` sebagai alternatif cut-out (pada Mac, paksa provider CPU jika
+CoreML tergantung).
+
+**Peraturan pemasangan:** semak versi dahulu, pasang hanya yang tiada, laporkan kegagalan dengan jelas, dan jangan
+dakwa setup siap jika semakan wajib gagal. Dalam environment cloud, aktifkan akses network penuh sebelum memuat turun
+model Whisper. GitHub menyimpan projek; ia tidak merender video.
 
 ### 7.2 Belum disahkan (semak sendiri sebelum guna komersial)
-- [BELUM DISAHKAN] **Lesen Remotion:** menurut nota projek sumber, percuma untuk individu dan syarikat kecil (≤ 3 orang),
+- [BELUM DISAHKAN] **Lesen Remotion (hanya jika masih guna Remotion):** menurut nota projek sumber, percuma untuk individu dan syarikat kecil (≤ 3 orang),
   syarikat lebih besar perlukan lesen syarikat. Semak terma semasa di laman rasmi Remotion untuk situasi anda.
 - [BELUM DISAHKAN] **Hak komersial TTS** bergantung pada pelan akaun. Suara klon hanya boleh dibuat daripada suara
   anda sendiri atau dengan kebenaran bertulis pemilik suara.
@@ -750,6 +1108,8 @@ Pelajaran teknikal daripada audit potongan dalam projek sumber:
 ### 7.3 Format input [DIPERIKSA]
 - Footage penyampai: 1080×1920 (menegak) atau 1920×1080, 30 fps disyorkan. 4K boleh, tetapi buat proxy untuk kerja.
 - **Footage telefon HDR (HLG 10-bit)** mesti ditukar ke SDR BT.709 sebelum digunakan dalam alat berasaskan browser.
+  [2027] Pada Mac, `avconvert -s in.mov -p Preset1920x1080 -o out.mov` kemudian re-encode ffmpeg `fps=30` bertag BT.709
+  paling hampir dengan rupa di iPhone; tone-map manual boleh membuatkan kulit dan baju putih terlebih dedah.
   Penukaran terus tanpa tone-mapping menyebabkan highlight pecah; tone-map "hable" sahaja boleh kelihatan mendatar,
   jadi tambah sedikit contrast/saturation dan semak dengan mata. Contoh titik mula:
   ```bash
@@ -758,7 +1118,8 @@ Pelajaran teknikal daripada audit potongan dalam projek sumber:
 - **Proxy untuk scrub pantas:** H.264 dengan GOP pendek (contoh `-g 10`) supaya seek dalam preview laju.
 - B-roll: tukar ke fps projek; bisukan audio.
 - Gambar: PNG untuk grafik dengan ketelusan, JPG untuk foto.
-- Cut-out beralfa: WebM VP9 dengan saluran alfa (`yuva420p`) berfungsi dalam Remotion.
+- Cut-out beralfa: WebM VP9 dengan saluran alfa (`yuva420p`), dibina dengan `alphamerge` terus daripada Y/U/V sumber
+  dan ditag BT.709, supaya warna sama dengan footage asal. [2027]
 
 ### 7.4 Tetapan export [DIPERIKSA]
 
@@ -865,6 +1226,31 @@ memerlukan nilai lain.
 
 ---
 
+## 0. Storyboard dan kelulusan sebelum render
+
+- [ ] Gambar storyboard bernombor meliputi semua scene/beat, dengan masa dan dialog/VO berkaitan.
+- [ ] Gambar sebenar sudah ditunjukkan kepada student; bukan jadual atau penerangan teks sahaja.
+- [ ] Student sudah meluluskan versi storyboard terkini dengan “ok storyboard” atau pengesahan jelas yang setara.
+- [ ] Pembetulan frame sudah ditunjukkan semula dan diluluskan; tiada isu visual yang masih menunggu keputusan.
+- [ ] Versi storyboard dan rekod kelulusan disimpan bersama projek sebelum render preview video.
+- [ ] Semakan motion, pacing, lip-sync dan audio dijalankan pada video selepas render, bukan dianggap lulus melalui gambar statik.
+
+## 0b. Cut & trim [2027]
+
+- [ ] Cut list (senyap, filler, ayat berulang, retake) sudah ditunjuk dan diluluskan sebelum memotong.
+- [ ] Take terakhir yang lengkap dipilih untuk setiap retake, atau sebab memilih take lain ditulis.
+- [ ] Titik potong daripada envelope tenaga, bukan timestamp ASR; tiada serpihan perkataan pada mana-mana potongan.
+- [ ] Jeda antara ayat ikut sasaran (~0.2 s iklan, ~0.3–0.4 s tutorial); jeda penekanan sengaja dikekalkan.
+- [ ] Suara tidak dipercepatkan atau diubah pitch.
+- [ ] Transkrip semula selepas potong: tiada ayat berulang tertinggal, maksud claim tidak berubah.
+
+## 0c. Copy DNA [2027] (jika ada reference)
+
+- [ ] `DNA_REPORT.md` meliputi editing, motion, audio dan 2D lawan 3D.
+- [ ] Jadual komponen (ada / tiada / versi) sudah ditunjuk; komponen yang tiada dipasang dengan izin atau alternatif dilabel.
+- [ ] Helaian banding reference lawan storyboard pada 3–4 beat sudah disemak.
+- [ ] Tiada kesan 2D yang didakwa sebagai 3D.
+
 ## 1. Teks
 
 - [ ] Setiap perkataan di skrin dieja betul dan sama dengan skrip / transkrip yang diluluskan.
@@ -890,7 +1276,14 @@ memerlukan nilai lain.
 - [ ] Tiada bahagian beku tanpa sebab (> ~0.6 s tanpa sebarang gerakan).
 - [ ] Teks kritikal dalam safe area (9:16: x ≈ 60–960, y ≈ 250–1500).
 - [ ] Rel butang kanan dan ~400 px bawah bebas daripada teks penting.
-- [ ] Tiada teks atau kad menutup muka.
+- [ ] Tiada teks atau kad menutup muka atau mulut; caption di bawah dagu atau di belakang kepala. [2027]
+- [ ] Teks muat dalam crop 4:5 Facebook (y ≈ 285–1635). [2027]
+- [ ] Zoom berpaksi pada mata; y mata tetap; tiada snap/shake dalam 9:16 atau 1:1 melainkan diminta. [2027]
+- [ ] Tiada overlay warna, scrim atau vignette di atas penyampai; cut-out sama warna dengan footage. [2027]
+- [ ] Tiada elemen bertindih atau label lari, termasuk pada frame tengah-tween. [2027]
+- [ ] Sampel 4 fps: tiada pentas kosong/gelap lebih 1 s. [2027]
+- [ ] Kunci API, token, signed URL, e-mel, nama klien dan maklumat peribadi dikaburkan. [2027]
+- [ ] Logo klien dan skrin hasil dalam footage tidak ditutup. [2027]
 - [ ] Satu titik fokus pada satu masa.
 - [ ] B-roll pada nisbah asal (tiada regangan), audio B-roll dibisukan.
 - [ ] Tiada kapsyen terbenam daripada klip sumber.
@@ -918,6 +1311,8 @@ memerlukan nilai lain.
 - [ ] Sync bibir: lag suara master lawan mix akhir ≈ 0 ms; kependaman rantaian sudah dipampas.
 - [ ] Tahap suara sekata antara shot.
 - [ ] Tiada klik, pop, clipping atau hum.
+- [ ] Suara asal tidak diproses (hanya gain linear) melainkan student meluluskan pemprosesan. [2027]
+- [ ] Whoosh ≤ ~4 seminit; SFX sama tidak lebih dua kali berturut-turut. [2027]
 - [ ] Tiada potongan di tengah perkataan.
 - [ ] Senyap terpanjang < ~0.35 s (iklan pendek).
 - [ ] Muzik di bawah suara (~13–16 dB) dan diduck semasa bercakap.
@@ -1055,7 +1450,9 @@ Isi dengan kod warna anda sendiri. Sampel daripada logo atau aset rasmi, jangan 
 | Fail footage | `[bilangan klip, nama fail neutral]` |
 | Resolusi / fps | `[contoh 1080×1920 / 30 fps]` |
 | HDR? | Ya (HLG/Dolby Vision) / Tidak / Tidak pasti |
-| Sudah dipotong? | Ya — jangan trim / Tidak — boleh buang dead air |
+| Sudah dipotong? | Ya — jangan trim / Tidak — potong ikut §0.2 (senyap, filler, retake) dengan cut list |
+| Ada retake / ayat diulang? | Ya / Tidak / Tidak pasti — default ambil take terakhir |
+| Jeda yang mesti dikekalkan (penekanan) | `[masa + sebab]` atau "Tiada" |
 | Bahagian yang **mesti** kekal | `[...]` |
 | Warna footage | Kekalkan asal / Boleh imbang antara shot / Lain: `[...]` |
 | Kedudukan muka dan tangan (anggaran) | `[contoh: muka tengah-atas, tangan kiri pegang prop]` |
@@ -1133,6 +1530,8 @@ Pilih satu:
 | Video rujukan | `[fail/pautan — untuk kajian sahaja, tiada apa-apa dibenamkan]` |
 | Apa yang disukai | `[contoh: pace, jenis transisi, saiz teks]` |
 | Apa yang tidak mahu ditiru | `[...]` |
+| Bahagian reference yang paling penting (masa) | `[contoh: hook 0–3 s, transisi pada 0:12]` |
+| Komponen yang diperlukan | AI isi selepas kajian DNA: `[komponen · ada / tiada]` |
 | Log video lama (hook/layout yang sudah digunakan) | `[fail log atau senarai]` |
 
 ## K. Semakan dan kelulusan
@@ -1141,5 +1540,8 @@ Pilih satu:
 |---|---|
 | Siapa yang meluluskan (peranan) | `[...]` |
 | Bilangan pusingan semakan | `[...]` |
-| Cara maklum balas | `[contoh: timecode + apa yang perlu diubah]` |
+| Cara maklum balas storyboard | `[contoh: Frame 03 — besarkan tajuk; kekalkan dialog]` |
+| Versi storyboard untuk diluluskan | `[versi + senarai frame/helaian]` |
+| Pengesahan sebelum render video | Balas “ok storyboard” atau kelulusan jelas yang setara selepas melihat gambar versi terkini |
+| Cara maklum balas video | `[contoh: timecode + apa yang perlu diubah]` |
 | Siapa buat pas dengar akhir | `[...]` |
