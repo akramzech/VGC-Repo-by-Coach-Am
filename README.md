@@ -91,6 +91,7 @@ Knowledge ni juga ada **VGC Editing Rules 2027** (Bahagian 0): cut list senyap d
 | Break Pattern | "Break Pattern" | Gambar cut-out kau + kad kertas, mustard/navy |
 | High Motion UI | "High Motion UI" | Iklan produk digital / kursus / app, 16:9. UI kaca gaya Apple, cursor bina logo live, demo feature boleh klik, page gelap-cerah dengan slide board, muzik funk |
 | Kertas Potong | "Kertas Potong" | Video explainer untuk cikgu / subjek sekolah, 16:9. Diorama kertas potong yang tenang, setiap ayat ada gambar, tangga langkah untuk ringkasan. Cukup bagi VO + nota/slide |
+| Morph Toon | "Morph Toon" | Video kartun 9:16 (25–40 s) dari skrip + suara kau sendiri, untuk apa-apa topik. Watak hoodie dengan perkataan / nama brand kau, muka berubah ikut ayat, angle bertukar setiap 2–4 saat, skrin laptop, gelembung komen, senarai, graf, dan boleh masukkan video sebelum/selepas dalam telefon |
 
 ## Tips
 - **Laptop paling stabil untuk render.** Phone sesuai untuk minta plan, skrip atau storyboard.

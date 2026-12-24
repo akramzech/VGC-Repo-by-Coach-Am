@@ -6,10 +6,10 @@ The skills `hyperframes`, `hyperframes-animation`, `hyperframes-audio`, `hyperfr
 They are included unmodified so the starter kit works out of the box. To update them to the latest version, run `npx hyperframes skills update`.
 
 ## Fonts
-Some style templates bundle open-licence fonts as `.woff2` files (Archivo, Inter, Poppins, Sacramento and others, from Google Fonts under the SIL Open Font License 1.1: https://openfontlicense.org). HyperFrames also bundles common Google Fonts at render time.
+Some style templates bundle open-licence fonts as `.woff2` or `.ttf` files (Archivo, Inter, Poppins, Sacramento and others, from Google Fonts under the SIL Open Font License 1.1: https://openfontlicense.org). HyperFrames also bundles common Google Fonts at render time.
 
 ## GSAP
-Compositions load GSAP from a CDN under the GSAP Standard License (https://gsap.com/standard-license).
+Compositions load GSAP from a CDN, and `morph-toon` bundles a copy, under the GSAP Standard License (https://gsap.com/standard-license).
 
 ## Style skills
-The 23 style skills (`native-viral-styles`, `astra-styles`, `glow-keyword-style`, `pip-explainer-style`, `storyteller-edu-style`, `journey-map-hook`, `epic-style`, `travel-style`, `neon-caption-explainer`, `long-form-video`, `orangy-blues`, `premium-black`, `red-blue-grade`, `porcelain-ink`, `dramatic-mc`, `solid-page`, `review-produk`, `clean-launch-motion`, `konstruktivis-paper-cut`, `sketch-whiteboard-style`, `break-pattern-story-style`, `high-motion-ui` and `kertas-potong`) were made by Coach Am (Video Guna Code) for students of the course. `vgc-master-knowledge` is Coach Am's own script and editing knowledge base. `storyboard-frames` is the shared storyboard review step used by every style.
+The 24 style skills (`native-viral-styles`, `astra-styles`, `glow-keyword-style`, `pip-explainer-style`, `storyteller-edu-style`, `journey-map-hook`, `epic-style`, `travel-style`, `neon-caption-explainer`, `long-form-video`, `orangy-blues`, `premium-black`, `red-blue-grade`, `porcelain-ink`, `dramatic-mc`, `solid-page`, `review-produk`, `clean-launch-motion`, `konstruktivis-paper-cut`, `sketch-whiteboard-style`, `break-pattern-story-style`, `high-motion-ui`, `kertas-potong` and `morph-toon`) were made by Coach Am (Video Guna Code) for students of the course. `vgc-master-knowledge` is Coach Am's own script and editing knowledge base. `storyboard-frames` is the shared storyboard review step used by every style.

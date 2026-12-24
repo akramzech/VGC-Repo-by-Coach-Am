@@ -1,0 +1,28 @@
+{
+  "tajuk": "gaji hilang",
+  "bahasa": "ms",
+  "vo": "vo.mp3",
+  "jenama": {"teks": "DUIT", "warna": "#2F8F83"},
+  "tonjol": {
+    "hijau": ["satu benda", "setiap belanja", "nampak"],
+    "merah": ["hilang", "pergi mana", "banyak", "bocor"]
+  },
+  "babak": [
+    {"jenis": "meja", "ikon_kad": "rm", "warna_kad": "hijau", "reaksi_akhir": "gelak",
+     "sarikata": ["Gaji baru masuk,", "rasa macam kaya."]},
+    {"jenis": "belakang", "skrin": {"jenis": "graf", "tajuk": "Baki akaun", "arah": "turun"},
+     "sarikata": ["Seminggu lepas tu,", "duit dah hilang."]},
+    {"jenis": "bahu", "cip": ["duit mana?", "tadi ada", "eh?"], "potong": false,
+     "sarikata": ["Korang pun tak tahu", "pergi mana."]},
+    {"jenis": "komen", "mood": "terkejut", "komen": ["Kopi", "Parking", "Barang online", "Delivery"],
+     "sarikata": ["Kopi, parking,", "barang online,", "sikit-sikit", "jadi banyak."]},
+    {"jenis": "cakap", "gelembung": {"jenis": "teks", "teks": ["Satu benda", "je."]},
+     "sarikata": ["Cuba buat", "satu benda je."]},
+    {"jenis": "belakang", "skrin": {"jenis": "senarai", "app": "Nota belanja", "item": ["Kopi  RM12", "Parking  RM6", "Barang  RM49"]},
+     "sarikata": ["Tulis setiap belanja", "dalam telefon."]},
+    {"jenis": "skrin", "skrin": {"jenis": "teks", "teks": ["Mana yang", "bocor?"], "warna": "merah"}, "label": "hujung bulan", "warna": "hijau",
+     "sarikata": ["Hujung bulan", "baru nampak,", "mana yang bocor."]},
+    {"jenis": "tanya", "tanda": "RM?", "ikon_kad": ["rm", "rm"], "warna_kad": ["merah", "hijau"],
+     "sarikata": ["Korang punya bocor", "paling besar apa?"]}
+  ]
+}
