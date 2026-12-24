@@ -23,7 +23,11 @@ Atau jalankan sendiri dalam Terminal:
 ```bash
 bash setup.sh
 ```
-Setup ni pasang Node.js, ffmpeg, package Python dan browser untuk render.
+Setup ni pasang Node.js (22.19 ke atas), ffmpeg, package Python dan browser untuk render. Kalau ada yang gagal, dia akan cakap **BELUM SIAP** dan sebabnya.
+
+**Guna Windows, atau nak AI semak satu-satu dan buat test render?** Jangan guna `setup.sh`. Buka salah satu fail ni, copy prompt dalam kotak dan paste dalam Claude Code / Codex:
+- [`setup/SETUP_CORE_14.md`](setup/SETUP_CORE_14.md): 14 komponen. Cukup untuk edit footage, sari kata dan motion 2D.
+- [`setup/SETUP_ADVANCED_18.md`](setup/SETUP_ADVANCED_18.md): Core + Three.js, Lottie, D3.js dan MediaPipe, untuk 3D dan teks di belakang kepala.
 
 > Nak guna voice-over AI (ElevenLabs)? Kau perlu API key sendiri. Jalankan `python3 .claude/skills/elevenlabs-voiceover/scripts/voiceover.py setup` dalam Terminal. **Jangan paste key dalam chat.**
 
@@ -46,6 +50,7 @@ Setup ni pasang Node.js, ffmpeg, package Python dan browser untuk render.
 Repo ni ada **VGC Master Knowledge** dengan formula skrip Coach Am. Contoh:
 - *"Tulis skrip HIKA 20 saat untuk produk aku: [fakta produk, audience, CTA]."*
 - *"Pilih formula yang sesuai (HKA / HIKA / SEEIUWTOA) dan tulis satu draf."*
+- *"Tulis skrip REN Story ~2 minit untuk [audience]: 5 hook R.E.N. dulu, semak fakta, lepas tu Draft TS."* (untuk video bercerita, bukan jualan)
 - *"Review video dalam output/ ikut Quality Checklist."*
 
 Claude akan tanya maklumat yang kurang, dan takkan reka testimoni atau harga.

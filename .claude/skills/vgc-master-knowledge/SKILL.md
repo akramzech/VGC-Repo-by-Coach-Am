@@ -1,19 +1,15 @@
 ---
 name: vgc-master-knowledge
 description: >-
-  "VGC Master Knowledge" (Versi 2027): Coach Am's reference for marketing video work AND the standing editing rules
-  for every VGC edit. Part 0 "VGC Editing Rules 2027" holds the shortcuts: cut & trim (silences ~0.2 s, cuts on the
-  energy envelope not Whisper times, filler/retake removal keeping the last complete take, cut list approved before
-  cutting), professional composition (nothing over the face, captions under the chin, social safe zones, eye-line
-  zoom, calm camera, grade and voice untouched, full-screen tilted B-roll, zoom+ring for tutorial steps, secrets
-  blurred, overlap checks), audio (voice unprocessed, music 11-20 dB under, SFX not swoosh-heavy) and Copy DNA from
-  a reference (study editing, study motion, 2D vs real 3D, map techniques to components, check Core 14 / Advanced 18
-  components are installed, side-by-side storyboard). Also the script formulas HKA (~8 s), HIKA (~20 s) and
-  SEEIUWTOA (~40 s), marketing thinking, casual Bahasa Melayu tone, the brief -> storyboard -> render workflow, the
-  editing system, QC checklist and student input template. Use it whenever a student asks for a skrip,
-  hook, iklan, copy, CTA, brief, plan video, edit footage, cut/trim, buang senyap, copy DNA, reference style, review
-  video or QC, or names HKA, HIKA, SEEIUWTOA, TCS or "formula Coach Am", and before planning any video with the style
-  skills, even if they don't name it.
+  "VGC Master Knowledge" (Versi 2027): Coach Am's knowledge for marketing videos plus the editing rules for every VGC
+  edit. Part 0 "Editing Rules 2027": cut list (silences, fillers, retakes), composition (face clear, captions under
+  the chin, safe zones), untouched voice and grade, and Copy DNA from a reference with a component check (Core 14 /
+  Advanced 18). Also the sales formulas HKA (~8 s), HIKA (~20 s) and SEEIUWTOA (~40 s), REN Story for non-sales
+  storytelling (R.E.N. hook, WTS zigzag, Bedah Brand, fact-check), casual Bahasa Melayu tone, the brief -> storyboard
+  -> render workflow, QC checklist and input template. Use it whenever a student asks for a skrip, hook, iklan, copy,
+  CTA, brief, plan video, edit footage, cut/trim, buang senyap, copy DNA, reference style, review video or QC, or
+  names HKA, HIKA, SEEIUWTOA, REN, WTS, storytelling, bedah brand, TOFU, TCS or "formula Coach Am", and before
+  planning any video with the style skills, even if they don't name it.
 ---
 
 # VGC Master Knowledge (Versi 2027 · 24 Dis 2026)
@@ -24,7 +20,8 @@ The full source is `references/VGC_MASTER_KNOWLEDGE.md` (Bahasa Melayu, Parts 0�
 |---|---|
 | ANY edit of footage (talking head, tutorial, ad) | **Part 0** first (§0.2 cut & trim, §0.3 composition, §0.4 audio, §0.7 quick check) |
 | Copy a reference's style ("nak macam ni", Copy DNA) | **Part 0 §0.5** (editing study, motion study, component map, install check, BANDING storyboard) |
-| Script, hook, copy, CTA, angle | Part 1 §2–5 (brand profile, marketing thinking, tone, **formulas**, hand-off format) |
+| Sales script, hook, copy, CTA, angle | Part 1 §2–5 (brand profile, marketing thinking, tone, **formulas**, hand-off format) |
+| Storytelling / awareness / TOFU script (not sales) | Part 1 **§5A REN Story** (formula by purpose, R.E.N. hook, WTS, Bedah Brand, fact-check, hand-off) |
 | Plan or brief a video | Part 0 §0.1 + Part 1 §6 + Part 2 §1 |
 | Edit decisions (colour, type, layout, motion, audio, export) | Part 2 (items marked [2027] are updated) |
 | Setup / components | Part 2 §7.1 (Core 14 / Advanced 18, Node ≥ 22.19) |
@@ -37,6 +34,7 @@ The full source is `references/VGC_MASTER_KNOWLEDGE.md` (Bahasa Melayu, Parts 0�
 - **Face clear, captions under the chin, safe zones, grade untouched, voice unprocessed** unless the student explicitly asks.
 - **Copy DNA = copy the visual language**, not "principles only"; never copy footage, logos, voice, music, text. Check components are installed before promising a technique; never pass 2D off as 3D.
 - **Exact formula definitions.** HKA = Hook jual apa → Killer USP → Action. HIKA = Hook Problem → Intro Product → Killer USP → Action. SEEIUWTOA = Situation → Exaggerate → Educate → Intro Product → USP → Who → Trust → Offer → Action. Never change what an acronym stands for.
+- **Pick the formula by purpose:** sales → HKA/HIKA/SEEIUWTOA; awareness / authority / storytelling → REN Story (§5A). Don't force a sales formula onto a TOFU video, and never put W/T/S or R/E/N labels in the spoken script.
 - **TCS (Teknik Campak Skrip):** its official steps are not in this file. Never invent a breakdown of T/C/S; ask for Coach Am's TCS module.
 - **Honesty:** no invented testimonials, prices, offers, scarcity, results or "100% berkesan". When Trust or Offer is missing, write `[BUKTI DIPERLUKAN]` / `[OFFER BELUM DISAHKAN]` and ask.
 - **Student's own brand:** use the student's facts, voice and assets, never the instructor's profile. Ask at most three questions per round.

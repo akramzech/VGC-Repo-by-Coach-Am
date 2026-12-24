@@ -42,7 +42,7 @@ Talk to the student in Bahasa Melayu (casual, like Coach Am) unless they write i
 If the student doesn't know which style to pick, ask what they have (footage or only a voice-over), the platform (9:16 or 16:9) and the mood. Then suggest two styles from the matching category.
 
 ### Scripts and marketing: `vgc-master-knowledge`
-Whenever a student asks for a script, hook, copy, CTA, brief, plan or review, first read `.claude/skills/vgc-master-knowledge/` and use Coach Am's formulas: **HKA** (~8 s), **HIKA** (~20 s) and **SEEIUWTOA** (~40 s), with the exact definitions in the knowledge file. Never invent testimonials, prices or offers. Every video plan starts from an approved script.
+Whenever a student asks for a script, hook, copy, CTA, brief, plan or review, first read `.claude/skills/vgc-master-knowledge/` and use Coach Am's formulas: **HKA** (~8 s), **HIKA** (~20 s) and **SEEIUWTOA** (~40 s), with the exact definitions in the knowledge file. Those three are for **sales** videos. For storytelling, awareness or authority videos (not sales) use **REN Story** (Part 1 §5A: R.E.N. hook, WTS zigzag, Bedah Brand structure, fact-check). Never invent testimonials, prices or offers. Every video plan starts from an approved script.
 
 Before editing any footage or copying a reference style, read **Part 0 (VGC Editing Rules 2027)** of the same knowledge file: cut list before cutting (silences, fillers, retakes, keep the last complete take), face clear with captions under the chin, social safe zones, grade and voice untouched, and the Copy DNA steps (study editing and motion, map techniques to components, check the Core 14 / Advanced 18 components are installed, side-by-side storyboard).
 
@@ -76,7 +76,8 @@ Before editing any footage or copying a reference style, read **Part 0 (VGC Edit
 - Never commit videos, audio or `work/` to git; `.gitignore` already excludes them.
 
 ## Environment
-- Run `bash setup.sh` once. It installs Node, ffmpeg, the Python packages and the HyperFrames render browser.
+- Mac / Linux cloud: run `bash setup.sh` once. It installs Node (>= 22.19), ffmpeg, the Python packages and the HyperFrames render browser, and exits with an error when a required check fails. Never tell the student the setup is ready after a failed run.
+- Windows, or a guided check with a test render: follow `setup/SETUP_CORE_14.md` (14 components) or `setup/SETUP_ADVANCED_18.md` (adds Three.js, Lottie, D3.js and MediaPipe). If `VGC_ENV.md` exists in the project root, use the Python recorded there.
 - Use a Python that has numpy, scipy, Pillow, opencv and pypdf. On macOS that is often `/usr/bin/python3`, not Homebrew's.
 - `npx hyperframes doctor` diagnoses a broken setup.
 - If plain `npx hyperframes` fails with ETARGET (a fresh release not yet served), pin a known-good version, for example `npx hyperframes@0.8.212 …`. The ported skills already pin one.

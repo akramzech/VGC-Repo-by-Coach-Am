@@ -27,7 +27,8 @@ Kemas kini aliran kerja · 4 November 2026. Formula marketing HKA, HIKA, SEEIUWT
 Versi 2027 · 24 Disember 2026 (asas: versi gabungan 1.0 · 2 Oktober 2026)
 
 > **Apa yang baharu dalam versi 2027:** Bahagian 0 *VGC Editing Rules 2027* ditambah di hadapan (cut & trim, retake,
-> composition, audio, Copy DNA dengan semakan komponen). Bahagian lama yang bercanggah sudah dikemas kini dan ditanda
+> composition, audio, Copy DNA dengan semakan komponen). Bahagian 1 §5A *Storytelling (REN Story)* ditambah untuk
+> video bukan jualan. Bahagian lama yang bercanggah sudah dikemas kini dan ditanda
 > **[2027]**. Setup teknikal diselaraskan dengan Core Setup (14 komponen) dan Advanced Setup (18 komponen).
 
 Satu fail rujukan untuk ChatGPT, Claude Chat, Claude Code dan Codex. Empat bahan sumber digabungkan sepenuhnya, bukan diringkaskan. Formula, contoh, sistem editing, checklist dan template input dikekalkan. Penyesuaian hanya pada nota platform, rujukan fail dalaman dan kebergantungan kit lama.
@@ -385,6 +386,8 @@ Jika diminta meniru gaya bahasa, minta 2–3 contoh tulisan student sendiri. Ken
 
 Definisi berikut mengikut bahan sumber pengajar. Jangan menukar kepanjangan akronim. Durasi 8/20/40 saat ialah sasaran format daripada modul, bukan jaminan panjang rakaman. Sahkan dengan bacaan sebenar, bukan sekadar bilangan perkataan.
 
+**[2027]** Tiga formula ini untuk **video jualan**. Untuk video bercerita, awareness atau bina authority (bukan jualan), guna **REN Story** dalam §5A (di bawah).
+
 ### HKA — super short, sasaran sekitar 8 saat
 
 **H: Hook jual apa → K: Killer USP → A: Action.**
@@ -432,6 +435,141 @@ Berikan objektif dan formula pilihan dalam satu baris, diikuti skrip spoken yang
 ### TCS
 
 Nama yang diberikan ialah **Teknik Campak Skrip**. Langkah rasmi, latihan dan rubrik kaedah ini belum dimasukkan. Jangan mereka pecahan huruf T/C/S atau mendakwa tips umum sebagai teknik rasmi. Gunakan modul TCS pengajar apabila dibekalkan.
+
+## 5A. Storytelling: video bukan jualan (REN Story) [2027]
+
+HKA, HIKA dan SEEIUWTOA ialah formula **video jualan**. Tidak semua video perlu menjual. Bila tujuannya untuk
+dikenali, membina authority atau edutainment, guna kaedah **REN Story**: hook R.E.N. untuk tarik perhatian dalam
+3 saat, zigzag **WTS** untuk kekalkan penonton, dan struktur **Bedah Brand** untuk susun isi. Kaedah ini disusun
+daripada kelas hook dan storytelling yang Coach Am pelajari dan gunakan dalam projek VGC.
+
+### 5A.1 Pilih formula ikut tujuan
+
+| Tujuan video | Peringkat penonton | Formula | Durasi biasa |
+|---|---|---|---|
+| Buat orang kenal, bina persepsi pakar | TOFU (orang ramai) | **REN Story** (R.E.N. + WTS + Bedah Brand) | ~2 minit (1.5–4 minit) |
+| Masalah → penyelesaian | MOFU (sedang menimbang) | WTS pendek + jambatan ke penyelesaian; HIKA jika produk disebut | 45–90 s |
+| Jual produk / offer | BOFU (sedia beli) | HKA / HIKA / SEEIUWTOA | 8 / 20 / 40 s |
+
+- **Nisbah content: lebih kurang 70% TOFU, 30% MOFU/BOFU.** Content produk sahaja berebut segelintir orang yang
+  sudah sedia membeli; content umum sahaja pula tidak menjual. Jualan berlaku di belakang (WhatsApp, funnel).
+- Satu video, satu tujuan. Jangan sumbat offer jualan ke dalam video storytelling TOFU.
+
+### 5A.2 Pagar dulu: generalist principle
+
+Sebelum cari topik, jawab dua soalan:
+1. **Nak dikenali sebagai pakar apa** di mata penonton?
+2. **Kepada siapa?**
+
+Kemudian besarkan topik dalam pagar itu. Contoh: klinik tongue-tie tidak hanya bercakap pasal tongue-tie; ia jadi
+"pakar kesihatan anak untuk ibu muda" dan bercakap tentang bahaya penapis air, anak tertelan bateri atau belon.
+Penonton yang betul datang, dan persepsi pakar terbina (halo effect). Kemunculan berulang juga membina kepercayaan
+(mere exposure effect): penonton lebih percaya orang yang mereka kerap nampak.
+
+### 5A.3 Hook R.E.N. (3 saat pertama)
+
+Hook ialah semua yang berlaku dalam 3 saat pertama: ayat, visual, teks di skrin dan bunyi. Lebih kurang 80%
+keputusan "tengok atau scroll" dibuat di sini, secara automatik.
+
+| Elemen | Maksud | Syarat |
+|---|---|---|
+| **R — Renown** | Nama yang dikenali ramai: jenama, syarikat, tokoh, tempat, laporan rasmi | Mesti **nama khas**. "Bola" bukan Renown; "Piala Dunia" atau nama pemain ialah Renown |
+| **E — Extreme** | Paling tinggi / paling rendah, pertama, outlier, angka yang mengejutkan | Mesti **benar dan boleh diukur**. "Mungkin nombor satu" atau metafora bukan Extreme |
+| **N — Negative** | Rasa tidak sedap: rugi, tutup, tipu, gagal, **larangan** ("jangan…"), sindiran | Jangan sampai fitnah atau menghina |
+
+- Gabungan terkuat: **nama terkenal + angka/kontras mengejut + soalan "kenapa / macam mana"**.
+- Satu atau dua elemen pun sudah cukup. **Jangan paksa ketiga-tiga sampai mengelirukan.**
+- R.E.N. bukan untuk 3 saat pertama sahaja; ia boleh digunakan dalam tajuk, teks skrin, visual dan B-roll
+  sepanjang video.
+- Cari tajuk/hook dulu (hadkan ~30 minit: senarai semua idea, pilih satu), baru tulis atau shoot.
+
+### 5A.4 WTS: cerita yang zigzag
+
+Cerita yang ditonton sampai habis ada **naik dan turun**:
+- **W — Want:** watak (brand, orang, kita) nak apa.
+- **T — Tapi:** halangan.
+- **S — So:** jadi dia buat apa.
+- Kemudian ulang **T → S → T → S**. Graf perhatian jadi zigzag, bukan rata.
+
+Contoh bentuk (kes klasik; semak fakta sebelum guna dalam video):
+- W: sebuah jenama kopi antarabangsa nak masuk pasaran Jepun.
+- T: orang Jepun ketika itu tidak biasa minum kopi.
+- S: mereka mengupah pakar psikologi untuk faham kenangan rasa orang Jepun, lalu mula dari situ.
+
+Peraturan WTS:
+- Mula dengan **Draft TS**: satu baris untuk setiap W / T / S. Uji ceritanya sedap atau tidak sebelum menulis panjang.
+- Bila terus tulis panjang, satu "W" boleh jadi tiga perenggan, jambatan ke "T" jadi jauh dan cerita jadi rata.
+- Bilangan TS tidak tetap. Satu TS yang padu pun boleh jadi.
+- Susunan cerita lebih penting daripada idea baharu. Topik yang orang lain sudah buat boleh menang jika disusun lebih baik.
+- Simpan **bank idea** (swipe file) cerita brand, kajian dan berita yang boleh diceritakan semula.
+
+### 5A.5 Struktur skrip "Bedah Brand" (7 langkah)
+
+1. **Hook:** fakta + nama terkenal + kontras → soalan "kenapa / macam mana".
+   Selalunya dibuka dengan "Ini adalah…" sambil tunjuk visual, atau dengan berita semasa.
+2. **Konteks ringkas:** "Sebelum tu kita kena tahu…" (satu perkara yang penonton perlu faham).
+3. **Jawapan biasa → tolak:** "Orang mungkin kata… tapi…". Ini "T" yang paling kuat.
+4. **Sebab sebenar:** bernombor ("sebab pertama… kedua…") atau ikut kronologi WTS dengan tahun dan angka.
+5. **Namakan konsep:** beri nama pada idea itu (contoh loss leader, brand halo effect, late mover). Ini membina authority.
+6. **Jambatan ke "kita":** pengajaran untuk penonton / owner bisnes.
+7. **CTA lembut atau tiada CTA:** soalan untuk ruangan komen, atau terus tamat. Video storytelling terbaik selalunya tiada CTA langsung.
+
+Panjang default ~2 minit (~300–340 perkataan BM; ~150–160 perkataan ≈ 1 minit). Dalam kajian akaun storytelling
+bisnes, video cerita brand terkenal 2–4 minit jauh lebih banyak ditonton berbanding tips umum bawah 60 s
+(korelasi, bukan jaminan). Buat versi 60 s hanya bila diminta, dan senaraikan apa yang dipotong.
+
+### 5A.6 Flow kerja storytelling
+
+1. **Tanda emosi + objektif** (contoh: terkejut → faham; sebak → terinspirasi). Supaya cerita tidak melompat.
+2. **Tanda tajuk/hook dengan R.E.N.** Label setiap hook dengan R / E / N.
+3. **Semak fakta** (lihat 5A.7) **sebelum** menulis skrip penuh. Sumber selalunya memberi twist baharu.
+4. **Draft TS.** Satu baris setiap beat.
+5. **Tulis skrip penuh** dalam struktur Bedah Brand.
+6. **Rehat 1–2 jam**, kemudian baca kuat sambil timer.
+7. **Potong.** Buang mana-mana ayat yang ceritanya masih jalan tanpanya. Pastikan zigzag tidak jadi rata. Kira perkataan.
+8. Shoot → edit (Bahagian 0 dan 2) → post.
+
+### 5A.7 Semak fakta (wajib untuk storytelling)
+
+- Setiap angka, tarikh, nama dan dakwaan mesti ada sumber yang **dibuka dan dibaca**, bukan diingat. Simpan
+  screenshot dalam folder projek (contoh `rujukan-hook/`) dan senarai dalam `FAKTA-RUJUKAN.md` (fakta, sumber, URL,
+  screenshot, "hati-hati").
+- Jika hanya nampak dalam hasil carian tanpa membuka artikel penuh, tulis begitu.
+- **Extreme mesti benar.** Jika "paling" tidak dapat disahkan, jangan guna "paling".
+- Bezakan **fakta** daripada **tafsiran** ("cara saya baca…"). Tafsiran boleh digunakan tetapi jangan disebut sebagai fakta.
+- Data yang ada bias (syarikat menguji produk sendiri, sampel kecil, view yang mungkin termasuk iklan): letak sumber
+  dalam caption.
+- Cerita peribadi ditanda **[sahkan]** dan ditanya kepada penyampai (maksimum 3 soalan). Jangan reka perasaan, angka
+  jualan, testimoni atau sebab-akibat.
+- Berita bergerak: semak semula fakta terkini sebelum rakaman.
+
+### 5A.8 Format serahan skrip storytelling
+
+Satu fail setiap skrip (contoh `skrip/NN-topik.md`):
+1. **Baris objektif:** TOFU / MOFU · formula (REN Story) · emosi · gaya · sasaran durasi.
+2. **Skrip spoken** bersih, tiada label, terus boleh dibaca kuat.
+3. **Peta struktur** dalam jadual: langkah Bedah Brand ↔ beat ↔ W/T/S ↔ R/E/N (nota: jangan masuk dalam rakaman).
+4. **Arahan visual:** # · beat · visual / B-roll · teks skrin. Asingkan daripada dialog.
+5. **Caption sumber.**
+6. **Status fakta:** ✅ disemak / ⚠️ hati-hati / [sahkan].
+7. Versi lama disimpan di bahagian Arkib bila refine.
+
+### 5A.9 Gaya bahasa dan visual storytelling
+
+- "saya" + "kita / korang", santai tetapi berautoriti. Manglish natural hanya pada perkataan yang memang orang
+  sebut (tapau, compare, but still, unfair advantage). Satu ayat, satu idea. Tulis untuk didengar. Banyak
+  "maksudnya…" untuk terangkan istilah; analogi pendek.
+- Visual: tunjuk nama terkenal dengan **screenshot atau still frame** untuk ulasan, bukan klip penuh milik pihak
+  lain. Logo dan iklan brand lain hanya sebagai rujukan ulasan, bukan branding video kita.
+- Editing storytelling biasanya lebih tenang: chapter card untuk setiap sebab, diagram garisan untuk konsep, nombor
+  besar untuk Extreme. Peraturan Bahagian 0 tetap terpakai (caption bawah dagu, grade dan suara tidak diusik).
+
+### 5A.10 Jangan
+
+- Jangan reka fakta, testimoni, angka, perasaan atau sebab-akibat.
+- Jangan paksa ketiga-tiga R.E.N. sampai mengelirukan.
+- Jangan masukkan label formula (W, T, S, R, E, N) ke dalam dialog rakaman.
+- Jangan guna formula jualan untuk video TOFU, dan jangan buang syarat penting sehingga maksud berubah.
 
 ## 6. Workflow video
 
@@ -521,6 +659,8 @@ Rekod pembetulan yang diluluskan: apa yang berubah, untuk video ini sahaja atau 
 
 **Skrip:** “Ini fakta produk, audience dan CTA saya: [...]. Pilih HKA/HIKA/SEEIUWTOA yang sesuai. Tulis satu draf natural dan tanda fakta yang masih kurang.”
 
+**Skrip storytelling [2027]:** “Saya nak dikenali sebagai pakar [bidang] kepada [audience]. Cadangkan 5 hook R.E.N. (label R/E/N setiap satu), semak fakta dengan sumber, kemudian buat Draft TS untuk hook terbaik. Lepas saya pilih, tulis skrip REN Story ~2 minit dalam struktur Bedah Brand.”
+
 **Analisis:** “Analisis sahaja video dan reference ini. Nyatakan skop media yang benar-benar diperiksa, apa yang berkesan, tiga masalah utama dan cadangan. Jangan edit atau ubah skrip dulu.”
 
 **Handoff:** “Berdasarkan keputusan yang diluluskan, bina satu brief untuk Claude Code atau Codex yang dipilih ikut format dalam knowledge. Senaraikan aset yang perlu saya pindahkan; jangan andaikan platform lain boleh baca lampiran di sini.”
@@ -535,7 +675,7 @@ Workflow ialah sintesis terpilih daripada kerja video terdahulu dan kit editing 
 
 ## 9. Penyesuaian platform dan tujuan video
 
-Fail ini ialah source rujukan, bukan skill yang diinstall. Untuk plan, ikut brief dan skop pengguna. Untuk Awareness–Edutainment, jangan paksa formula sales: bina hook, persoalan, penerangan mendalam, contoh dan takeaway. Untuk Sales, pilih HKA/HIKA/SEEIUWTOA ikut tujuan dan maklumat tersedia.
+Fail ini ialah source rujukan, bukan skill yang diinstall. Untuk plan, ikut brief dan skop pengguna. Untuk Awareness–Edutainment, jangan paksa formula sales: guna REN Story (§5A) — hook R.E.N., zigzag WTS, struktur Bedah Brand dan semak fakta. Untuk Sales, pilih HKA/HIKA/SEEIUWTOA ikut tujuan dan maklumat tersedia.
 
 Untuk brief editing VGC, utamakan soundtrack instrumental dan SFX procedural melalui kod. Jika alat tidak tersedia, nyatakan; jangan tukar sumber muzik atau gunakan servis berbayar tanpa izin. Ini tidak bermakna voice-over turut dijana melalui kod.
 
@@ -1392,7 +1532,8 @@ Jika sesuatu bahagian tidak berkaitan, tulis "Tiada" supaya editor tahu ia senga
 | Perkara | Isi |
 |---|---|
 | Nama projek (untuk folder, tanpa maklumat peribadi) | `[NAMA_PROJEK]` |
-| Jenis video | Iklan pendek / Tutorial / Explainer / Opini / Lain-lain: `[...]` |
+| Jenis video | Iklan jualan / Storytelling (TOFU) / Tutorial / Explainer / Opini / Lain-lain: `[...]` |
+| Tujuan | Jualan (HKA / HIKA / SEEIUWTOA) / Kenal & authority (REN Story) / Masalah → penyelesaian |
 | Platform utama | Reels / TikTok / Shorts / YouTube / Lain-lain: `[...]` |
 | Format | 9:16 (1080×1920) / 16:9 (1920×1080) |
 | Durasi sasaran | `[.. – .. s]` |
