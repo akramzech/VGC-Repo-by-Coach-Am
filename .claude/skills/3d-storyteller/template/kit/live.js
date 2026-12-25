@@ -1,0 +1,40 @@
+// kemas kini bentuk dan kedudukan terus dalam buffer GPU, tanpa bina semula scene
+import { THREE } from "./engine.js";
+import { appendBVHData, appendBVHSubtree, appendGeometryData } from "/npm/three-mesh-bvh@0.10.1/src/webgpu/utils/packBVHBufferUtils.js";
+import { wave } from "./props.js";
+import { torso } from "./watak.js";
+import { mix, ss, clamp, noise } from "./sdf.js";
+export function soft(s, mesh, fn) { const g = mesh.geometry, rest = g.attributes.position.array.slice(); (s.userData.soft ??= []).push({ mesh, g, rest, fn }); return mesh; }
+export class Live {
+  constructor(pt, R) { this.pt = pt; this.R = R; this.bd = pt._bvhData; const m = this.bd.attributeLayout.members, st = this.bd.attributeLayout.stride; this.lay = { members: m.filter((q) => q.name === "position" || q.name === "normal"), stride: st }; this.layC = { members: m.filter((q) => ["position", "normal", "color"].includes(q.name)), stride: st }; }
+  buf(st) { return this.R.backend.get(st.proxyNode ? st.proxyNode.value : st.value)?.buffer; }
+  attr(st) { return st.proxyNode ? st.proxyNode.value : st.value; }
+  write(st, off, len) { const a = this.attr(st), b = this.R.backend.get(a)?.buffer; if (!b) return; this.R.backend.device.queue.writeBuffer(b, off, a.array.buffer, a.array.byteOffset + off, len); }
+  soft(list, t) {
+    const { bd } = this; for (const o of list) { const p = o.g.attributes.position; if (o.fn(o.rest, p.array, t, o) === false) continue; o.g.computeVertexNormals(); const info = (o.info ??= bd._packedObjects.find((q) => q.object === o.mesh).data), lay = o.color ? this.layC : this.lay; info.bvh.refit();
+      const G = this.attr(bd.storage.geometry), n = info.range.vertexCount * lay.stride; appendGeometryData(info.bvh, info.range, 0, new Float32Array(G.array.buffer, info.attributesOffset * 4, n), lay, bd); this.write(bd.storage.geometry, info.attributesOffset * 4, n * 4);
+      const N = this.attr(bd.storage.nodes); for (const q of bd._subtreeInfo) if (q.data === info) { appendBVHSubtree(info.bvh._roots[q.root], q.node, q.size, info.bvh.indirect ? 0 : -info.range.start / 3, q.base, N.array.buffer); this.write(bd.storage.nodes, q.base * 64, q.size * 64); } }
+  }
+  move(emissive) { const { bd, pt } = this; pt.scene.updateMatrixWorld(true); const { bvh, storage } = bd; bvh.refit(); const N = this.attr(storage.nodes); appendBVHData(bvh, null, 0, N.array.buffer); const cnt = bvh._roots.reduce((a, r) => a + r.byteLength / 32, 0); this.write(storage.nodes, 0, cnt * 64);
+    const O = this.attr(storage.objects), inv = new THREE.Matrix4().copy(bvh.matrixWorld).invert(); bd._getTransformMap(bvh).forEach((i) => bd.writeObjectRecord(i, inv, i.objectIndex, O.array.buffer)); this.write(storage.objects, 0, O.array.byteLength); if (emissive) pt._updateEmissiveTriangles(); pt.reset(); }
+}
+/* ---------- laut ---------- */
+export function liveSea(s, m, k = 1, drift = 0) { const S = m.userData.sea, c = m.geometry.attributes.color.array; soft(s, m, (r, p, t) => { const T = S.t + t * k; for (let i = 0; i < S.sx.length; i++) { const x = S.sx[i], z = S.sz[i], [X, Y, Z] = wave(x + drift * t, z, T, S.amp), nn = S.sn[i]; p[i * 3] = x + X; p[i * 3 + 1] = S.y + Y + nn * 0.02 * S.amp; p[i * 3 + 2] = z + Z; const h = Y / (0.42 * S.amp + 0.001), a = ss(-0.2, 1.1, h), f = S.foam * ss(0.75, 1.15, h + nn * 0.55); for (let q = 0; q < 3; q++) c[i * 3 + q] = mix(mix(S.a[q], S.b[q], a), S.w[q], f); } }); s.userData.soft.at(-1).color = true; }
+export const float = (g, S, t, { k = 1, a = 0.6, h = 1 } = {}) => { const b = (g.userData.b ??= { p: g.position.clone(), r: g.rotation.clone() }), f = (x, z) => wave(x, z, S.t + t * k, S.amp)[1], { x, z } = b.p, d = 1.2, y0 = (f(x, z) + f(x + d, z) + f(x - d, z)) / 3, z0 = b.z0 ?? (b.z0 = (wave(x, z, S.t, S.amp)[1] + wave(x + d, z, S.t, S.amp)[1] + wave(x - d, z, S.t, S.amp)[1]) / 3); g.position.y = b.p.y + (y0 - z0) * h; g.rotation.x = b.r.x + (f(x, z - d) - f(x, z + d)) / (2 * d) * a; g.rotation.z = b.r.z + (f(x + d, z) - f(x - d, z)) / (2 * d) * a; };
+/* ---------- watak ---------- */
+const PV = [0, 0.98, 0], SOFT = ["shirt", "cuffs", "placket", "collar", "collarTrim", "buckle", "sampin", "belt", "hand0", "hand1", "kerisWood", "kerisHilt", "cape"], m3 = (e) => new THREE.Matrix4().makeRotationFromEuler(new THREE.Euler(...(e || [0, 0, 0]))).elements;
+const Z3 = [0, 0, 0], up = (y) => ss(0.9, 1.22, y);
+export function rig(s, ch, light = false) {
+  const { o, head: H, lids, eyes } = ch.userData, st = { t: 0, lean: 0, twist: 0, sway: 0, breath: 0, cape: 0, arm: [Z3, Z3], fore: [Z3, Z3] }, A = o.arms, kids = ch.children.filter((c) => c.isMesh);
+  const T = { m: m3(), a: [m3(), m3()], f: [m3(), m3()] }, rot = (m, c, v) => { const x = v[0] - c[0], y = v[1] - c[1], z = v[2] - c[2]; return [c[0] + m[0] * x + m[4] * y + m[8] * z, c[1] + m[1] * x + m[5] * y + m[9] * z, c[2] + m[2] * x + m[6] * y + m[10] * z]; }, L = (a, b, w) => [a[0] + (b[0] - a[0]) * w, a[1] + (b[1] - a[1]) * w, a[2] + (b[2] - a[2]) * w];
+  const body = (v) => { const w = up(v[1]); let q = v; if (st.breath && v[2] > 0) q = [v[0] * (1 + 0.012 * st.breath * Math.exp(-(((v[1] - 1.25) / 0.13) ** 2))), v[1], v[2] * (1 + 0.05 * st.breath * Math.exp(-(((v[1] - 1.25) / 0.13) ** 2)))]; return w ? L(q, rot(T.m, PV, q), w) : q; };
+  for (const c of kids) { if (!SOFT.includes(c.name)) { if (["legs", "shoes", "pants"].includes(c.name)) continue; c.userData.p0 = c.position.toArray(); continue; } if (light && !["shirt", "cuffs", "hand0", "hand1", "collar", "placket", "collarTrim"].includes(c.name)) continue;
+    const r = c.geometry.attributes.position.array, n = r.length / 3, wa = new Float32Array(n), wf = new Float32Array(n), si = new Uint8Array(n), hand = c.name.startsWith("hand"), cuff = c.name === "cuffs", sh = c.name === "shirt";
+    if (hand || cuff || sh) for (let i = 0; i < n; i++) { const p = [r[i * 3], r[i * 3 + 1], r[i * 3 + 2]], k = hand ? +c.name[4] : p[0] > 0 ? 1 : 0, a = A[k]; si[i] = k; if (hand || cuff) { wa[i] = wf[i] = 1; continue; } if (p[0] * a.s < 0.08) continue; const D = [0, 1, 2].map((q) => a.E[q] - a.S[q]), F = [0, 1, 2].map((q) => a.W[q] - a.E[q]), dl = D[0] ** 2 + D[1] ** 2 + D[2] ** 2, fl = F[0] ** 2 + F[1] ** 2 + F[2] ** 2, td = [0, 1, 2].reduce((q, j) => q + (p[j] - a.S[j]) * D[j], 0) / dl, tf = [0, 1, 2].reduce((q, j) => q + (p[j] - a.E[j]) * F[j], 0) / fl; wa[i] = ss(-0.004, 0.03, torso(...p)) * ss(-0.12, 0.2, td); wf[i] = wa[i] * ss(-0.15, 0.18, tf) * ss(0.7, 1.0, td); }
+    const cape = c.name === "cape"; soft(s, c, (R, p) => { for (let i = 0; i < n; i++) { let v = [R[i * 3], R[i * 3 + 1], R[i * 3 + 2]]; const k = si[i]; if (wf[i]) v = L(v, rot(T.f[k], A[k].E, v), wf[i]); if (wa[i]) v = L(v, rot(T.a[k], A[k].S, v), wa[i]); if (cape && st.cape) { const w = ss(1.35, 0.3, v[1]) * st.cape, q = st.t; v = [v[0] + w * (0.05 * Math.sin(q * 2.6 + v[1] * 5 + v[0] * 3) + 0.045), v[1] + w * 0.02 * Math.sin(q * 3.1 + v[0] * 8), v[2] + w * (0.055 * Math.sin(q * 3.4 + v[1] * 6 + v[0] * 9) - 0.05)]; } v = body(v); p[i * 3] = v[0]; p[i * 3 + 1] = v[1]; p[i * 3 + 2] = v[2]; } }); }
+  const hp = H.position.toArray(), hr = H.rotation.toArray().slice(0, 3);
+  ch.userData.pose = (q) => { Object.assign(st, q); T.m = m3([st.lean, st.twist, st.sway]); for (const k of [0, 1]) { T.a[k] = m3(st.arm[k]); T.f[k] = m3(st.fore[k]); } for (const c of kids) if (c.userData.p0) c.position.set(...body(c.userData.p0)); H.position.set(...body(hp)); const h = q.head || Z3; H.rotation.set(hr[0] + st.lean + h[0], hr[1] + st.twist + h[1], hr[2] + st.sway + h[2]); const b = q.blink || 0; for (const l of lids) l.rotation.x = mix(-0.65, 0.47, b); if (q.look) for (const e of eyes) e.rotation.set(q.look[0], q.look[1], 0); if (ch.userData.brush) { const B = ch.userData.brush, b0 = (B.userData.b0 ??= B.position.toArray()); let v = rot(T.f[1], A[1].E, b0); v = body(rot(T.a[1], A[1].S, v)); B.position.set(...v); } };
+  ch.userData.pose({}); return ch;
+}
+// kelip mata pada masa tertentu
+export const blink = (t, ...at) => at.reduce((a, b) => Math.max(a, ss(b - 0.09, b, t) * ss(b + 0.17, b + 0.05, t)), 0);

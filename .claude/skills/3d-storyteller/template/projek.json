@@ -1,0 +1,15 @@
+{
+  "tajuk": "Cerita Saya",
+  "bahasa": "ms",
+  "tempoh": 6,
+  "babak": [
+    {"id": 1, "mula": 0, "visual": "Budak kampung menyapa kamera depan rumah"},
+    {"id": 2, "mula": 3, "visual": "Kapal belayar masuk waktu senja"}
+  ],
+  "sarikata": [
+    [0.2, 1.5, "Tulis *cerita* korang"],
+    [1.5, 3.0, "dekat sini."],
+    [3.2, 5.6, "Babak *seterusnya.*"]
+  ],
+  "sfx": [["burung", 0, -20, {"tempoh": 3}], ["whoosh", 2.7, -14], ["ombak", 2.9, -18, {"tempoh": 3.1}]]
+}

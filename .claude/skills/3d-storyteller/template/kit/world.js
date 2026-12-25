@@ -1,0 +1,53 @@
+import { THREE } from "./engine.js";
+import * as T from "./textures.js";
+import { noise, mix, clamp, ss, surf, mesh, smin, ell, len, rng, geom } from "./sdf.js";
+const C = (h) => { const c = new THREE.Color(h); return [c.r, c.g, c.b]; };
+const L3 = (a, b, t) => [mix(a[0], b[0], t), mix(a[1], b[1], t), mix(a[2], b[2], t)];
+const fbm = (x, y, z, o = 5) => { let a = 0.5, s = 0; for (let i = 0; i < o; i++) { s += a * noise(x, y, z); x = x * 2.03 + 7; y *= 2.03; z = z * 2.03 + 3; a *= 0.5; } return s; };
+const P = (o) => new THREE.MeshPhysicalMaterial(o);
+const put = (s, g, m, p, r) => { const x = new THREE.Mesh(g, m); if (p) x.position.set(...p); if (r) x.rotation.set(...r); s.add(x); return x; };
+const rect = (s, col, I, w, h, p, t) => { const l = new THREE.RectAreaLight(col, I, w, h); l.position.set(...p); l.lookAt(...t); l.visibleToCameraRays = false; s.add(l); return l; };
+const tube = (pts, r, n = 60, m = 14) => new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts.map((p) => new THREE.Vector3(...p))), n, r, m);
+function sky(fn, w = 1024) { const h = w / 2, d = new Float32Array(w * h * 4); for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) { const th = ((i + 0.5) / w - 0.5) * 6.283185, el = ((j + 0.5) / h - 0.5) * Math.PI, c = fn(Math.cos(el) * Math.cos(th), Math.sin(el), Math.cos(el) * Math.sin(th)); d.set([...c, 1], (j * w + i) * 4); } const t = new THREE.DataTexture(d, w, h, THREE.RGBAFormat, THREE.FloatType); t.mapping = THREE.EquirectangularReflectionMapping; t.minFilter = t.magFilter = THREE.LinearFilter; t.wrapS = THREE.RepeatWrapping; t.needsUpdate = true; return t; }
+// Gunung Jerai sebagai medan ketinggian
+function mountain(W, H, D, n, style) {
+  const pos = [], col = [], ind = [], hf = (u, v) => { const x = (u - 0.5) * 2, z = (v - 0.35) * 1.7; let r = len(x * 1.0, z), e = Math.exp(-r * r * 6.5) * 0.95 + 0.4 * Math.exp(-((x + 0.52) ** 2 * 16 + z * z * 9)) + 0.33 * Math.exp(-((x - 0.5) ** 2 * 14 + z * z * 9)); if (style === "film") { const rd = 1 - Math.abs(fbm(x * 3.2, 1, z * 3.2, 6)) * 2; e *= 0.74 + 0.36 * rd; e += 0.012 * noise(x * 90, 2, z * 90) * ss(0.02, 0.12, e); } else e *= 1 + 0.12 * noise(x * 3, 0, z * 3); return Math.max(-0.03, e - 0.04); };
+  for (let j = 0; j <= n; j++) for (let i = 0; i <= n; i++) { const u = i / n, v = j / n, h = hf(u, v); pos.push((u - 0.5) * W, h * H, (v - 0.35) * D); const t = noise(u * 60, 3, v * 60) * 0.5 + 0.5; let c = L3(C("#24472c"), C("#4f7a3c"), t); c = L3(c, C("#7a7760"), ss(0.62, 0.85, h + 0.1 * noise(u * 20, 1, v * 20))); if (style === "film") c = L3(c, C("#c9a884"), 0.32 - 0.1 * h); col.push(...c); }
+  for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const a = j * (n + 1) + i; ind.push(a, a + n + 1, a + 1, a + 1, a + n + 1, a + n + 2); }
+  return geom(pos, ind, null, null, col);
+}
+export function world(s, mode) {
+  if (mode === "film") {
+    const sun = new THREE.Vector3(0.42, 0.17, -0.9).normalize(), zen = C("#2f5f9e"), mid = C("#e79a66"), hor = C("#ffcf8f");
+    const env = sky((x, y, z) => { const up = Math.max(y, 0), a = x * sun.x + y * sun.y + z * sun.z; let c = L3(hor, mid, ss(0, 0.16, up)); c = L3(c, zen, ss(0.1, 0.62, up)); const cl = ss(0.02, 0.32, fbm(x / (up + 0.22) * 1.3, 2, z / (up + 0.22) * 2.6, 6) + 0.04) * ss(0.02, 0.12, up) * ss(0.95, 0.5, up); c = L3(c, L3(C("#ffd0a4"), C("#a8687a"), ss(0.0, 0.35, fbm(x * 5, y * 9, z * 5, 4) + 0.15)), cl * 0.8); const g = Math.pow(Math.max(a, 0), 40) * 1.6 + Math.pow(Math.max(a, 0), 1500) * 40; c = [c[0] + g * 1.0, c[1] + g * 0.62, c[2] + g * 0.3]; if (y < 0) c = L3(c, C("#4a4038"), ss(0, -0.15, y)); return c.map((k) => k * 0.95); });
+    s.background = env; s.environment = env; s.backgroundIntensity = 1; s.environmentIntensity = 0.75;
+    rect(s, "#ffe8cf", 19, 1.7, 1.7, [-2.2, 2.7, 2.7], [0, 1.45, 0]); rect(s, "#ffb066", 30, 0.7, 1.6, [1.9, 2.5, -1.5], [0, 1.5, 0]); rect(s, "#ffd9b0", 60, 30, 30, [-40, 40, -70], [-6, 4, -118]); rect(s, "#9fc0ff", 2.2, 2.4, 2.4, [2.9, 1.6, 2.4], [0, 1.3, 0]);
+    put(s, mountain(64, 15.5, 44, 420, "film"), P({ vertexColors: true, roughness: 1, specularIntensity: 0.1 }), [-6.5, -1.8, -118]);
+    // laut
+    const n = 420, pos = [], ind = []; for (let j = 0; j <= n; j++) for (let i = 0; i <= n; i++) { const v = Math.pow(j / n, 2.2), z = -3 - v * 160, x = (i / n - 0.5) * mix(14, 150, v), sc = 1 / (1 + v * 1.2); pos.push(x, -1.6 + sc * (0.16 * Math.sin(x * 0.9 + z * 0.5) + 0.1 * Math.sin(z * 1.7 - x * 0.6) + 0.11 * fbm(x * 1.6, 0, z * 2.4, 4)), z); } for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const a = j * (n + 1) + i; ind.push(a, a + 1, a + n + 1, a + 1, a + n + 2, a + n + 1); }
+    put(s, geom(pos, ind, null, null), P({ color: "#0d4652", roughness: 0.12, ior: 1.33, side: THREE.DoubleSide }));
+    // dek dan pagar kapal
+    const wd = T.wood("#7a4a2a", "#3d1f0e"), wm = P({ map: wd, roughness: 0.55, clearcoat: 0.15, clearcoatRoughness: 0.4 }), dk = P({ map: T.wood("#5a3018", "#2a1408"), roughness: 0.45, clearcoat: 0.35, clearcoatRoughness: 0.25 }), gold = P({ color: "#e8a83e", roughness: 0.28, metalness: 1 });
+    const bx = (w, h, d) => { const g = new THREE.BoxGeometry(w, h, d); return g; };
+    for (let i = 0; i < 26; i++) put(s, bx(0.196, 0.05, 6), wm, [(i - 13) * 0.2, -0.027 + (i % 3) * 0.002, 0.4]);
+    const Z = -1.25; for (const [y, r] of [[0.98, 0.055], [0.42, 0.04]]) put(s, tube([[-3, y + 0.1, Z + 0.3], [-1.2, y, Z], [1.2, y, Z], [3, y + 0.1, Z + 0.3]], r, 60, 24), dk);
+    put(s, tube([[-3, 1.115, Z + 0.3], [-1.2, 1.035, Z], [1.2, 1.035, Z], [3, 1.115, Z + 0.3]], 0.014, 60, 12), gold);
+    const bal = new THREE.LatheGeometry(new THREE.SplineCurve([[0.02, 0], [0.036, 0.04], [0.022, 0.1], [0.044, 0.24], [0.026, 0.38], [0.036, 0.46], [0.024, 0.54]].map((p) => new THREE.Vector2(...p))).getPoints(50), 28); bal.computeVertexNormals(); for (let i = -9; i <= 9; i++) put(s, bal, dk, [i * 0.2, 0.43, Z + Math.max(0, Math.abs(i) - 5) * 0.03]);
+    // tali layar berpintal
+    const rope = P({ color: "#b08a58", roughness: 0.95 }); const R1 = (A, B, r) => { for (let k = 0; k < 3; k++) { const pts = []; for (let i = 0; i <= 240; i++) { const t = i / 240, a = t * len(B[0] - A[0], B[1] - A[1], B[2] - A[2]) / (r * 9) * 6.283 + k * 2.094; pts.push([mix(A[0], B[0], t) + Math.cos(a) * r * 0.55, mix(A[1], B[1], t), mix(A[2], B[2], t) + Math.sin(a) * r * 0.55]); } put(s, tube(pts, r * 0.6, 720, 7), rope); } };
+    R1([1.02, 0.98, Z], [0.62, 4.2, -1.9], 0.02); R1([1.42, 0.98, Z], [0.7, 4.2, -1.9], 0.02); R1([-1.5, 1.0, Z], [-0.9, 4.2, -1.9], 0.02);
+    for (let i = 0; i < 6; i++) { const y = 1.35 + i * 0.36, t = (y - 0.98) / 3.22; put(s, tube([[mix(1.02, 0.62, t), y, mix(Z, -1.9, t)], [mix(1.22, 0.66, t), y - 0.015, mix(Z, -1.9, t)], [mix(1.42, 0.7, t), y, mix(Z, -1.9, t)]], 0.012, 12, 8), rope); }
+    return;
+  }
+  const vinyl = mode === "vinyl", bump = vinyl ? {} : { normalMap: T.clayBump(4), normalScale: new THREE.Vector2(0.7, 0.7) }, M = (color, o = {}) => P({ color, side: THREE.DoubleSide, ...(vinyl ? { roughness: 0.34, clearcoat: 0.8, clearcoatRoughness: 0.15 } : { roughness: 0.85, ...bump }), ...o }), D = vinyl ? 0 : 1;
+  const top = vinyl ? C("#38b6c9") : C("#7cc0d8"), low = vinyl ? C("#ffd38a") : C("#fbe3bd"); const env = sky((x, y) => L3(low, top, ss(-0.05, 0.6, y)).map((k) => k * 0.9), 256); s.environment = sky((x, y, z) => { const k = 0.55 + 0.6 * ss(-0.1, 0.9, y) + (z > 0 ? 0.25 : 0); return [k, k * 0.93, k * 0.84]; }, 256); s.environmentIntensity = vinyl ? 0.65 : 0.6; s.background = env;
+  const wall = surf((u, v) => [(u - 0.5) * 16, -1 + v * 8, -4.2], 2, 40), wc = []; for (let i = 0; i < wall.attributes.position.count; i++) wc.push(...L3(low, top, ss(0.9, 3.6, wall.attributes.position.getY(i)))); wall.setAttribute("color", new THREE.Float32BufferAttribute(wc, 3)); put(s, wall, P({ vertexColors: true, roughness: 0.95, side: THREE.DoubleSide }));
+  rect(s, "#fff3e2", vinyl ? 17 : 15, vinyl ? 1.5 : 1.1, vinyl ? 1.5 : 1.1, [-2.1, 3.0, 2.6], [0, 1.3, 0]); rect(s, "#ffe0c0", 3, 2.6, 2.6, [2.9, 1.8, 2.5], [0, 1.3, 0]); rect(s, vinyl ? "#ffffff" : "#ffd9a0", 16, 0.8, 1.6, [1.8, 2.7, -1.6], [0, 1.6, 0]); rect(s, "#fff2dc", 7, 4, 1.4, [0, 3.9, -2.0], [0, 1.2, -3.6]);
+  // set mainan: gunung, laut berlapis, awan
+  const lump = (f, a) => (x, y, z) => a * noise(x * f, y * f, z * f), l1 = lump(D ? 4.5 : 2, D ? 0.045 : 0.0), peak = (cx, cy, cz, r, h, col) => { const f = (x, y, z) => { const t = clamp((y - cy) / h), R = r * Math.pow(1 - t, 0.85) + 0.1; return (len(x - cx, (z - cz) * 1.4) - R) * 0.7 + l1(x, y, z) + (y > cy + h ? y - cy - h : 0); }; return mesh((x, y, z) => smin(f(x, y, z), len(x - cx, y - cy - h * 0.97, z - cz) - 0.1, 0.12), [cx - r - 0.3, cy - 0.05, cz - r], [cx + r + 0.3, cy + h + 0.3, cz + r], 0.03, { uv: (x, y) => [x * 0.25, y * 0.25], color: (x, y) => { const t = (y - cy) / h; return L3(C(col), C(vinyl ? "#f4e7c4" : "#d9d2a8"), ss(0.68, 0.72, t + 0.05 * Math.sin(x * 9))); } }); };
+  const gm = M("#ffffff", { vertexColors: true }); put(s, peak(-0.75, 0.55, -3.0, 1.25, 1.75, vinyl ? "#2fa565" : "#5f9a55"), gm); put(s, peak(0.75, 0.55, -3.3, 0.95, 0.95, vinyl ? "#58c276" : "#86b265"), gm);
+  for (let i = 0; i < 4; i++) { const c = (vinyl ? ["#0a7fa6", "#12a0bf", "#46c3d3", "#8fe0df"] : ["#2f7f9e", "#4a9db3", "#79bcc6", "#b5dcd8"])[i], z = -2.35 + i * 0.32, y0 = 0.98 - i * 0.13; put(s, surf((u, v) => { const x = (u - 0.5) * 9, w = 0.075 * Math.sin(x * 4.2 + i * 1.7) + 0.02 * D * noise(x * 6, i, 1), r = 0.055, b = v * 2; return b < 1 ? [x, mix(-0.4, y0 + w, b), z + r] : [x, y0 + w + Math.sin((b - 1) * Math.PI) * r, z + r * Math.cos((b - 1) * Math.PI)]; }, 260, 26, [4, 1]), M(c)); }
+  const R = rng(5), cloud = (cx, cy, cz, k) => { const b = Array.from({ length: 7 }, (_, i) => [cx + (i - 3) * 0.14 * k, cy + (R() - 0.3) * 0.08 * k, cz + (R() - 0.5) * 0.1, (0.11 + 0.09 * Math.sin((i + 0.5) / 7 * 3.14)) * k]); return mesh((x, y, z) => { let d = 9; for (const q of b) d = smin(d, len(x - q[0], y - q[1], z - q[2]) - q[3], 0.05); return d + l1(x * 1.6, y * 1.6, z * 1.6) * 0.6; }, [cx - 0.75 * k, cy - 0.35 * k, cz - 0.4 * k], [cx + 0.75 * k, cy + 0.4 * k, cz + 0.4 * k], 0.022); };
+  const cm = M(vinyl ? "#ffffff" : "#fbf6ea"); for (const [x, y, z, k] of [[0.85, 2.05, -2.7, 0.9], [-0.95, 1.55, -2.2, 0.6], [0.95, 1.5, -2.1, 0.5]]) { put(s, cloud(x, y, z, k), cm); put(s, new THREE.CylinderGeometry(0.004, 0.004, 3, 8), P({ color: "#e8e0d0", roughness: 0.6 }), [x, y + 1.5, z]); }
+  put(s, new THREE.CylinderGeometry(0.75, 0.8, 0.12, 96), M(vinyl ? "#ffb23e" : "#d99a4e"), [0, -0.065, 0]); put(s, new THREE.PlaneGeometry(16, 10), M(low && (vinyl ? "#12a0bf" : "#7fb7bd")), [0, -0.13, 0], [-Math.PI / 2, 0, 0]);
+}
