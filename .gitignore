@@ -29,3 +29,6 @@ __pycache__/
 
 # ...but keep the media that ships inside skills (SFX packs, template assets)
 !.claude/skills/**
+
+# Third-party engine each student downloads for high-end-story (not ours to share)
+.claude/skills/cinematic/

@@ -1,0 +1,4 @@
+{ "title": "Story Baru", "duration": 6, "fps": 24, "fadeIn": 0.01, "fadeOut": 0.8, "vo": 0.4,
+  "times": [0, 3],
+  "caps": [[0.0, 2.4, "HOOK.", "big"], [2.6, 5.2, "Ayat seterusnya\nikut suara.", ""]],
+  "endcard": { "at": 4.8, "title": "TAJUK", "sub": "Sari kata kecil" } }

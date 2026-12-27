@@ -1,0 +1,3 @@
+{ "title": "Story Baru", "version": 1,
+  "frames": [ {"n": 1, "t": 1.0, "line": "HOOK.", "visual": "Rumah kampung waktu senja", "changed": false},
+              {"n": 2, "t": 4.0, "line": "Ayat seterusnya", "visual": "Watak di tengah", "changed": false} ] }

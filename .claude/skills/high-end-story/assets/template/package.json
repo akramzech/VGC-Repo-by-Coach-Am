@@ -1,0 +1,6 @@
+{
+  "name": "high-end-story-project",
+  "private": true,
+  "type": "module",
+  "devDependencies": { "playwright": "^1.66.1" }
+}
