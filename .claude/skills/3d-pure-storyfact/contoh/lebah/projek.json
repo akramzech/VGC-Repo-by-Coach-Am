@@ -1,0 +1,9 @@
+{"tajuk":"Lebah Mati Lepas Sengat","slug":"lebah-sengat","versi":2,"fps":30,"total":17,
+ "gambar":{},
+ "vo":{"fail":"audio/vo.mp3","lead":0.6,"jeda":[],"naik":[]},
+ "beats":[
+  {"id":"1","t0":0,"t1":3.2,"ayat":"Semua orang takut kena sengat lebah.","visual":"Muka bertemu muka. Lebah terapung depan hidung seorang lelaki, dia undur dan menjerit.","label":{"teks":"TAKUT LEBAH?","jenis":"merah","masa":1.1},"papan":2.1},
+  {"id":"2","t0":3.2,"t1":8.4,"ayat":"Padahal, lepas dia sengat orang, dia yang mati. Jadi kenapa dia sengat jugak?","visual":"Senja, kamera rapat di tanah. Lebah jatuh terlentang, kaki melipat, sehelai kelopak turun.","label":{"teks":"DIA YANG MATI","jenis":"merah","masa":2.5},"hud":"gelap","papan":4.7},
+  {"id":"3","t0":8.4,"t1":13.2,"ayat":"Ada seekor lebah madu. Dia cuma nak bawa nektar balik ke sarang.","visual":"Siang. Lebah atas bunga gergasi, hisap nektar, kemudian pandang kita dan senyum.","label":{"teks":"+ CARI NEKTAR","jenis":"hijau","masa":2.7},"papan":3.5},
+  {"id":"4","t0":13.2,"t1":17,"ayat":"Tapi ada orang datang dekat sangat. Jadi dia sengat.","visual":"Dari belakang bahu lebah di pintu sarang. Tangan besar datang, lebah meluru, gelap.","label":{"teks":"DEKAT SANGAT!","jenis":"merah","masa":1.5},"papan":2.1}
+ ]}

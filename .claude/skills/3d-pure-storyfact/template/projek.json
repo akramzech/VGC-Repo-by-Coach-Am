@@ -1,0 +1,8 @@
+{"tajuk":"Tajuk Cerita","slug":"tajuk-cerita","versi":1,"fps":30,"total":9,
+ "gambar":{},
+ "vo":{"fail":"audio/vo.mp3","lead":0.6,"jeda":[],"naik":[]},
+ "beats":[
+  {"id":"1","t0":0,"t1":3,"ayat":"Ayat yang disebut dalam babak ini.","visual":"Dua orang di padang, seorang tunjuk ke atas.","label":{"teks":"MASALAH?","jenis":"merah","masa":1.2}},
+  {"id":"2","t0":3,"t1":6,"ayat":"Ayat kedua.","visual":"Dua belas bot muncul satu demi satu.","label":{"teks":"+ JAWAPAN","jenis":"hijau","masa":1.6}},
+  {"id":"3","t0":6,"t1":9,"ayat":"Ayat ketiga.","visual":"Anjing laut berenang.","hud":"gelap"}
+ ]}
